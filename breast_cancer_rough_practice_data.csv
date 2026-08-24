@@ -1,0 +1,1016 @@
+patient_id,year,age,sex,country,bmi,family_history,smoking,alcohol_use,physical_activity,screening,cancer_stage,incidence_rate,mortality_rate
+P10637,2011,72.0,female,U.K.,34.4,No,Never,None,Moderate,Yes,I,103.1,9.9
+P10810,2007,59.0,Female,UK,30.4,No,Former,Low,low,No,stage ii,62.8,2.6
+P10728,2005,42.0,Female,Germany,33.6,No,Former,Moderate,Moderate,Yes,IV,56.1,4.3
+P10713,2013,52.0,Female,Australia,20.3,NO,Current,Low,Low,nan,III,55.1,2.6
+P10136,2002,52.0,female,india,23.8,NO,never,Low,High,Yes,II,75.9,5.5
+P10426,2021,64.0,F,USA ,25.9,No,Former,none,Low,No,II,63.8,12.4
+P10396,2015,54.0,Female,India,25.4,Yes,current,Moderate,HIGH,NO,Stage 1,37.4,3.2
+P10025,2000,48.0,F,Australia,25.5,Yes,never,Moderate,High,No,nan,20.6,2.4
+P10422,2021,,Female,Australia,24.7,No,Never,None,Low,No,III,55.3,9.5
+P10218,2021,73.0,Female,UK,24.3,No,Current,none,Moderate,nan,stage ii,91.2,7.9
+P10684,2002,48.0,Female,U.K.,26.5,No,Never,none,Moderate,yes,I,50.1,9.2
+P10283,2022,69.0,Female,india,23.2,nan,Never,Moderate,Moderate,No,II,44.8,7.8
+P10242,2015,52.0,Female,Australia,26.9,Yes,Never,Moderate,low,Yes,III,22.0,4.0
+P10375,2017,41.0,Female,Germany,20.8,No,Never,None,Moderate,NO,I,24.3,0.5
+P10450,2019,34.0,Female,Canada,36.3,No,current,none,Moderate,No,Stage 1,58.3,4.2
+P10110,2016,55.0,Female,Canada,26.2,nan,Never,None,Low,Yes,I,82.6,14.5
+P10092,2020,65.0, FEMALE,UK,22.9,No,Never,Low,Low,Yes,II,72.7,15.3
+P10782,2015,59.0,Female,USA ,26.7,No,Never,None,Moderate,No,stage ii,68.3,14.5
+P10555,2008,55.0,female,Canada,27.2,No,Never,Low,Low,No,II,37.9,3.5
+P10585,2022,,Female,USA ,19.4,No,Never,Moderate,Moderate,No,Stage 1,63.4,7.2
+P10242,2015,52.0,Female,Australia,26.9,Yes,Never,Moderate,low,Yes,III,22.0,4.0
+P10520,2015,28.0,Female,India,22.8,No,Former,High,Moderate,No,III,34.3,11.6
+P10722,2024,31.0,Female,UK,29.2,yes,Never,None,Moderate,No,III,49.1,11.9
+P10878,2022,55.0,Female,U.K.,34.0,nan,Never,None,Moderate,Yes,stage ii,58.3,6.5
+P10523,2016,78.0,Female,Canada,26.4,No,current,Moderate,low,nan,Stage 1,86.1,17.1
+P10654,2018,50.0,Female,Germany,30.7,NO,Never,Low,Moderate,No,III,38.8,0.5
+P10201,2008,45.0,Female,UK,29.8,nan,never,None,High,Yes,I,69.9,9.5
+P10778,2008,47.0,Female,india,18.6,nan,Never,Low,Moderate,Yes,nan,39.6,5.5
+P10635,2017,43.0,F,Australia,24.7,NO,Never,Low,Moderate,Yes,Stage 1,61.3,5.2
+P10582,2004,50.0,Female,USA,27.5,No,Former,Moderate,Moderate,yes,stage ii,46.2,7.2
+P10666,2003,44.0,female,Canada,24.4,Yes,Never,Low,Moderate,Yes,II,71.0,17.2
+P10290,2002,63.0,Female,Bangladesh,,Yes,Former,Low,Low,Yes,III,46.5,2.9
+P10196,2011,62.0,Female,Australia,16.8,No,never,Low,High,No,II,44.1,2.5
+P10216,2001,46.0,Female,Germany,25.4,Yes,Never,Low,High,yes,III,46.6,3.6
+P10631,2002,48.0,Female,Australia,21.5,No,Never,Moderate,Moderate,Yes,Stage 1,26.8,2.0
+P10558,2020,60.0,Female,Bangladesh,16.0,No,never,None,Low,Yes,Stage 1,47.4,7.0
+P10569,2004,57.0,female,Germany,37.0,nan,Former,None,Moderate,No,III,91.7,16.8
+P10646,2007,71.0,Female,India,21.1,No,Never,Low,low,Yes,III,51.6,11.9
+P10537,2000,48.0,Female,UK,23.2,No,Never,Low,Moderate,Yes,Stage 1,51.9,1.9
+P10506,2021,60.0,F,UK,26.5,No,current,Low,Low,No,I,68.4,9.3
+P10895,2020,45.0,Female,U.K.,18.4,No,never,Low,Low,No,I,32.6,1.3
+P10234,2005,59.0,female,USA,31.8,No,Never,Moderate,nan,No,II,68.9,9.1
+P10172,2005,51.0,Female,Bangladesh,29.2,No,Never,Moderate,Moderate,Yes,II,24.6,1.1
+P10598,2018,65.0,Female,Bangladesh,36.6,nan,Former,None,Low,yes,II,73.4,5.5
+P10865,2004,64.0,Female,USA,18.2,NO,Never,nan,Moderate,yes,I,41.8,8.7
+P10725,2009,43.0,F,Australia,,No,Never,Moderate,Moderate,Yes,II,82.6,15.8
+P10215,2016,61.0,Female,Bangladesh,21.8,No,Former,none,Moderate,Yes,II,43.5,5.2
+P10603,2018,58.0,Female,india,34.2,nan,Former,none,Moderate,yes,I,59.9,8.5
+P10869,2001,62.0,female,Australia,25.9,NO,Former,Low,Low,No,I,43.4,11.3
+P10620,2020,61.0,Female,India,34.9,No,Never,High,Low,Yes,II,74.0,16.7
+P10668,2018,50.0,Female,Canada,22.9,No,Current,Moderate,Low,NO,II,32.5,7.1
+P10547,2017,51.0,F,India,22.4,No,Never,None,Low,No,II,18.4,0.5
+P10187,2002,39.0,F,india,22.5,NO,never,Moderate,Low,NO,II,36.0,0.5
+P10839,2005,50.0,Female,UK,25.7,NO,Never,Moderate,Low,Yes,I,43.3,6.9
+P10016,2002,79.0,female,UK,20.2,No,Current,None,Low,yes,I,55.0,2.8
+P10397,2006,57.0,Female,USA ,32.6,No,Current,None,Low,Yes,II,51.9,9.4
+P10467,2000,58.0,female,india,32.4,No,Former,None,Moderate,No,I,48.3,2.8
+P10278,2000,46.0,Female,india,25.4,No,Never,Low,HIGH,Yes,III,46.9,13.8
+P10781,2020,67.0,female,U.K.,30.5,No,Former,Low,low,Yes,Stage 1,46.9,0.5
+P10787,2004,47,F,USA,31.5,No,Never,Low,Moderate,No,II,62.6,4.0
+P10579,2006,52.0, FEMALE,India,,NO,Never,High,HIGH,No,stage ii,5.0,5.3
+P10594,2015,59.0,Female,Australia,26.1,No,current,Moderate,Low,Yes,II,70.9,17.2
+P10508,2003,85.0,Female,USA ,37.4,No,Current,Low,Low,nan,II,117.0,29.1
+P10126,2022,63.0,Female,U.K.,30.3,No,current,None,Moderate,Yes,II,37.4,13.5
+P10346,2020,29.0,Female,india,25.2,NO,never,None,High,Yes,Stage 1,21.4,0.5
+P10328,2006,47.0,female,USA,28.4,Yes,Former,Low,Moderate,No,nan,38.5,11.5
+P10490,2004,76.0,Female,India,21.5,yes,Never,None,Moderate,NO,II,83.2,13.1
+P10465,2020,38.0,F,India,23.5,No,Never,Moderate,low,Yes,III,44.1,9.3
+P10438,2011,61.0,Female,Germany,40.1,No,Never,None,High,No,stage ii,71.1,12.9
+P10957,2006,47.0,female,Bangladesh,21.4,No,Never,None,Low,Yes,II,56.6,4.1
+P10542,2012,23.0,Female,UK,26.2,Yes,Former,None,Moderate,Yes,Stage 1,13.0,4.9
+P10761,2004,57.0,Female,Australia,32.2,No,current,Low,High,yes,Stage 1,59.4,8.6
+P10378,2021,57.0,female,Germany,26.0,No,Never,High,High,Yes,Stage 1,58.4,0.6
+P10071,2009,56.0,Female,USA ,28.2,yes,Never,None,Moderate,Yes,I,42.1,7.6
+P10392,2000,59.0,female,India,27.4,No,Current,Low,low,No,II,63.6,11.7
+P10211,2004,53.0,Female,Australia,,No,Never,Low,High,yes,stage ii,59.6,4.3
+P10736,2004,37.0,female,Australia,24.7,No,Former,Moderate,Low,yes,I,49.8,8.3
+P10065,2017,52.0,F,UK,21.9,Yes,Never,nan,Moderate,No,IV,18.6,4.7
+P10119,2006,62.0,Female,USA ,23.7,No,Never,Moderate,Moderate,No,III,81.0,8.5
+P10147,2014,54.0,Female,Germany,26.5,No,never,Low,low,NO,III,42.5,6.9
+P10518,2015,64.0,Female,Germany,20.7,No,Never,none,Low,Yes,II,57.0,7.4
+P10130,2002,69.0,Female,Canada,31.4,Yes,Former,None,Low,No,Stage 1,64.4,9.3
+P10254,2019,58.0,Female,Canada,33.9,No,Never,Moderate,Moderate,NO,Stage 1,43.4,2.4
+P10379,2002,57.0,Female,U.K.,28.5,No,Never,Low,Moderate,No,nan,105.4,5.3
+P10429,2009,43.0,Female,india,28.5,Yes,nan,nan,Moderate,Yes,stage ii,27.8,0.5
+P10717,2021,27.0,Female,india,26.7,Yes,Never,Low,Moderate,Yes,I,22.6,0.5
+P10459,2022,52.0,female,Bangladesh,23.1,No,Never,Moderate,Moderate,Yes,I,22.7,8.7
+P10044,2020,58.0,F,India,21.6,No,Never,None,Moderate,Yes,II,41.1,8.6
+P10828,2022,38.0,Female,U.K.,32.1,No,Current,None,Low,No,II,62.8,15.0
+P10561,2010,59.0,Female,India,25.5,No,current,Moderate,HIGH,Yes,Stage 1,26.2,0.7
+P10386,2022,,Female,USA ,27.7,NO,Current,None,Low,Yes,nan,63.1,5.2
+P10140,2002,66.0,Female,U.K.,25.5,No,Never,None,High,Yes,I,60.6,16.2
+P10567,2003,69.0,F,USA ,28.9,Yes,Current,High,Moderate,No,IV,69.9,14.1
+P10571,2023,45.0, FEMALE,U.K.,28.3,No,Never,None,Moderate,No,II,32.4,4.4
+P10804,2018,29.0,Female,USA ,28.8,Yes,Never,Low,High,No,II,35.1,3.6
+P10691,2005,62.0,female,India,21.1,nan,nan,High,Low,Yes,III,30.0,1.4
+P10718,2021,65.0,F,Australia,27.6,No,Never,None,HIGH,Yes,IV,72.7,1.6
+P10875,2018,74.0,Female,U.K.,27.4,nan,Current,Moderate,nan,Yes,Stage 1,78.3,8.9
+P10924,2016,63.0,Female,Germany,19.5,yes,Never,None,High,No,III,57.4,6.0
+P10874,2010,53.0,Female,Canada,26.1,No,Never,nan,High,Yes,I,71.7,16.8
+P10418,2014,,Female,Australia,18.9,No,Never,High,High,Yes,II,60.9,16.4
+P10854,2018,22.0,Female,UK,25.0,nan,Never,None,Moderate,Yes,III,45.4,8.8
+P10319,2000,73.0,Female,Canada,,No,Current,None,HIGH,NO,III,61.4,3.9
+P10843,2014,42.0,Female,USA ,23.2,Yes,Current,Moderate,Low,yes,II,54.0,10.5
+P10123,2001,,female,Germany,33.3,No,Never,None,High,Yes,Stage 1,101.8,19.4
+P10360,2005,,Female,Bangladesh,,Yes,Former,Low,Low,NO,III,52.5,6.4
+P10767,2017,49.0,Female,U.K.,20.8,NO,Former,Low,Moderate,nan,nan,77.3,18.8
+P10707,2019,73.0,Female,india,29.4,NO,Never,none,Moderate,Yes,I,93.4,13.8
+P10131,2011,41.0,Female,Australia,29.8,No,Never,High,Moderate,Yes,II,86.7,13.9
+P10466,2000,57.0,Female,India,30.0,No,Current,Moderate,High,Yes,I,38.9,5.8
+P10373,2000,58.0,Female,india,24.2,No,nan,Moderate,Low,Yes,III,65.8,12.1
+P10347,2000,36.0, FEMALE,india,33.7,nan,Never,Low,Moderate,Yes,I,50.0,8.1
+P10831,2020,65.0,Female,Germany,23.3,Yes,Current,Low,Moderate,Yes,stage ii,69.2,9.5
+P10701,2020,36.0,Female,U.K.,18.7,yes,Former,High,Moderate,No,III,41.9,4.5
+P10180,2000,47.0,Female,UK,,No,Never,High,Low,Yes,Stage 1,33.0,5.0
+P10023,2001,20.0,Female,USA,27.4,NO,Former,None,low,Yes,II,9.1,3.2
+P10907,2001,57.0,Female,UK,24.0,nan,Current,Moderate,Low,Yes,I,39.4,3.0
+P10255,2006,59.0,F,Canada,24.7,No,Current,None,Moderate,Yes,I,27.3,2.0
+P10562,2023,63.0,Female,Bangladesh,19.5,No,Never,High,High,Yes,II,39.9,9.0
+P10856,2004,41.0,Female,USA,24.0,No,Current,None,Moderate,Yes,IV,22.2,1.4
+P10740,2016,49.0,Female,India,32.8,Yes,Current,Low,Low,Yes,I,61.1,8.9
+P10916,2014,46.0,female,Bangladesh,23.0,No,Never,Moderate,Moderate,Yes,II,87.7,11.7
+P10994,2004,67.0,Female,india,21.3,No,Never,None,Low,Yes,Stage 1,70.5,5.3
+P10686,2024,58.0,Female,india,29.6,Yes,Never,Low,Moderate,Yes,III,50.8,9.3
+P10128,2023,49.0,Female,U.K.,20.4,nan,Never,Low,Low,Yes,Stage 1,71.6,11.9
+P10176,2010,53.0,Female,Canada,23.2,NO,Never,None,Moderate,No,III,32.4,8.2
+P10312,2017,,Female,Bangladesh,23.0,nan,Current,Low,Moderate,No,I,33.2,5.9
+P10320,2003,32.0,Female,Bangladesh,29.1,No,Former,Low,High,No,I,60.1,1.0
+P10436,2007,56.0,Female,Australia,27.7,No,Never,Low,HIGH,NO,III,61.0,9.7
+P10495,2004,66.0,F,Bangladesh,30.0,No,Former,None,Moderate,No,Stage 1,57.1,0.5
+P10821,2021,44.0,Female,Australia,25.1,Yes,Current,Moderate,Low,Yes,IV,45.1,6.8
+P10964,2016,56.0,F,Canada,23.0,yes,nan,None,Moderate,Yes,II,47.3,9.0
+P10146,2008,52.0,Female,U.K.,29.1,NO,Never,None,High,Yes,IV,46.4,6.4
+P10687,2016,35.0,F,USA,25.5,No,Never,None,High,NO,stage ii,19.6,0.5
+P10863,2019,47.0,F,Germany,35.0,nan,Never,None,High,Yes,IV,83.1,20.7
+P10079,2013,53.0,Female,USA ,39.8,No,Never,None,Low,No,III,32.0,2.5
+P10524,2019,51.0,Female,india,28.2,yes,Never,Low,Low,Yes,I,58.4,19.0
+P10703,2004,42.0,Female,India,18.5,No,Never,Moderate,Moderate,No,II,7.7,0.5
+P10834,2010,68.0,Female,India,32.7,No,Never,None,Moderate,No,Stage 1,59.7,13.9
+P10209,2002,47.0,Female,UK,16.0,No,Former,None,Low,No,Stage 1,12.8,0.5
+P10093,2023,65.0,Female,Australia,26.9,NO,Never,Low,Low,Yes,II,63.1,2.7
+P10164,2006,50.0, FEMALE,Bangladesh,25.0,Yes,Never,Moderate,low,Yes,nan,52.9,10.0
+P10778,2008,47.0,Female,india,18.6,nan,Never,Low,Moderate,Yes,nan,39.6,5.5
+P10989,2019,64.0,Female,U.K.,34.5,NO,Never,Low,High,Yes,I,85.7,8.3
+P10277,2001,51.0,Female,Germany,16.0,No,nan,Low,Moderate,Yes,II,83.5,3.4
+P10169,2012,51.0,F,Bangladesh,16.0,No,Never,None,Moderate,NO,Stage 1,48.0,7.1
+P10230,2022,32.0,Female,Bangladesh,17.1,No,Former,Low,Low,Yes,II,5.5,8.7
+P10321,2000,53.0,Female,Germany,25.7,NO,Never,Low,Low,Yes,III,63.4,10.5
+P10575,2015,39.0,Female,India,24.4,No,Never,Low,Moderate,NO,nan,23.7,1.9
+P10423,2018,60.0,Female,Bangladesh,27.9,No,never,Low,Moderate,Yes,III,53.1,15.3
+P10103,2023,22.0,F,india,22.7,No,Never,none,nan,Yes,III,20.7,7.2
+P10658,2000,41.0,female,U.K.,23.7,Yes,Never,None,Low,Yes,II,43.1,3.1
+P10047,2017,53.0, FEMALE,USA ,25.4,Yes,Former,None,High,NO,II,53.6,7.8
+P10340,2005,47.0,Female,Bangladesh,,No,Never,Low,High,No,I,55.9,9.2
+P10026,2011,32.0,F,India,24.7,No,Current,None,Low,No,II,31.8,6.2
+P10628,2006,40.0,Female,Bangladesh,23.2,NO,Never,None,Moderate,nan,I,33.2,3.9
+P10213,2023,59.0,Female,USA,26.2,No,Never,High,Low,NO,III,47.7,0.5
+P10324,2015,59.0,Female,India,32.4,Yes,never,None,Moderate,Yes,III,84.3,3.9
+P10632,2022,35.0,Female,Canada,28.5,No,never,Moderate,High,Yes,II,41.3,1.0
+P10788,2005,39.0,female,Canada,30.6,No,Never,None,Low,No,II,45.1,3.5
+P10912,2024,29.0,female,Bangladesh,30.5,No,Never,Low,Moderate,No,III,43.4,9.1
+P10323,2020,44.0,Female,Germany,32.3,No,Former,Moderate,Moderate,Yes,IV,66.6,24.6
+P10366,2013,57.0,Female,Australia,,yes,never,None,Moderate,Yes,I,80.1,1.2
+P10712,2016,56.0,Female,India,,No,Never,None,Moderate,Yes,I,77.6,5.2
+P10199,2021,24.0,Female,U.K.,19.9,No,Current,None,Moderate,Yes,IV,17.7,1.7
+P10640,2011,53.0,Female,Canada,29.7,No,Never,None,High,No,II,36.3,4.0
+P10182,2024,63.0,Female,india,26.0,nan,Never,Low,nan,Yes,IV,53.7,4.0
+P10860,2016,67.0,Female,Canada,34.1,No,Never,nan,Low,Yes,Stage 1,90.7,19.0
+P10888,2023,56.0,Female,India,34.8,NO,Never,Low,Low,NO,IV,89.0,9.6
+P10051,2017,48.0,Female,USA ,34.3,Yes,never,Low,Low,No,stage ii,56.0,0.5
+P10148,2014,43.0,female,USA,27.8,No,Never,nan,High,Yes,III,52.1,10.5
+P10731,2020,61.0,Female,U.K.,16.0,No,Former,None,Moderate,NO,II,54.5,5.5
+P10819,2011,43.0,female,Australia,33.4,No,Never,None,Low,No,nan,47.1,7.9
+P10900,2020,44.0,Female,U.K.,22.2,nan,Former,None,Moderate,No,stage ii,41.7,11.3
+P10669,2011,50.0,female,india,27.3,Yes,never,None,Low,Yes,II,39.9,15.0
+P10410,2000,62.0,Female,Germany,,nan,Never,None,Moderate,No,I,44.5,12.3
+P10675,2002,40.0,Female,india,29.4,No,Current,None,Moderate,Yes,III,43.4,0.5
+P10697,2014,41.0,F,India,24.1,Yes,Never,None,low,yes,II,32.7,0.5
+P10006,2006,20.0,Female,Germany,27.4,No,Never,Low,low,NO,stage ii,35.5,0.5
+P10077,2009,68.0,Female,Australia,24.3,No,Never,None,Low,NO,IV,66.3,3.0
+P10462,2022,84.0,Female,Australia,29.1,Yes,current,Low,Low,NO,I,43.5,7.5
+P10149,2009,54.0,Female,India,26.3,No,Never,Low,Low,Yes,II,23.2,2.6
+P10512,2018,37.0,Female,india,21.0,yes,Never,Low,High,No,II,39.2,4.7
+P10901,2005,53.0,Female,Germany,25.8,Yes,never,None,Low,Yes,IV,62.7,13.2
+P10811,2001,35.0,Female,U.K.,21.5,No,never,Low,Moderate,NO,II,37.0,2.1
+P10876,2014,49.0,Female,Australia,27.5,NO,nan,Moderate,Moderate,No,II,74.6,0.5
+P10724,2011,38.0,F,Canada,22.5,nan,nan,High,Moderate,yes,stage ii,41.8,5.0
+P10578,2016,44.0,F,india,,No,Never,None,High,Yes,II,67.4,0.5
+P10022,2005,56.0,Female,USA,17.0,No,current,None,Moderate,No,I,34.2,6.6
+P10873,2015,53.0,Female,UK,28.5,No,never,none,Low,nan,nan,45.7,7.4
+P10617,2019,40.0,Female,Bangladesh,25.6,No,never,Low,Moderate,No,II,27.6,0.8
+P10633,2010,44.0,Female,India,33.6,NO,never,None,low,Yes,stage ii,77.9,17.5
+P10019,2001,42.0,Female,india,20.6,No,Never,Moderate,Low,Yes,I,41.2,12.0
+P10849,2000,79.0,Female,USA ,32.2,No,Never,nan,High,No,I,94.1,17.7
+P10135,2000,50.0,female,india,28.9,No,Never,Moderate,Moderate,NO,stage ii,24.9,0.5
+P10528,2002,62.0,F,Australia,31.3,Yes,Former,None,Moderate,Yes,II,69.1,8.0
+P10405,2006,54.0,F,UK,17.4,NO,Former,Low,High,Yes,I,56.2,10.9
+P10260,2006,35.0,Female,Australia,32.6,NO,Never,None,Low,Yes,III,77.3,17.3
+P10809,2016,42.0,Female,india,28.8,NO,Never,None,low,Yes,III,18.9,7.8
+P10272,2015,63.0,Female,India,38.0,NO,never,None,High,Yes,II,82.0,8.1
+P10800,2013,47.0, FEMALE,U.K.,29.7,Yes,Never,None,Low,Yes,III,28.6,3.4
+P10525,2023,75.0,Female,Germany,21.8,No,Current,None,Moderate,Yes,I,66.4,10.7
+P10478,2006,49.0,Female,USA ,27.0,Yes,Never,Low,low,No,III,87.3,20.9
+P10383,2017,33.0, FEMALE,Canada,24.7,No,Never,None,High,Yes,III,80.7,13.1
+P10805,2012,44.0,Female,Canada,23.8,No,Former,None,low,Yes,IV,46.9,6.2
+P10532,2010,70.0,Female,UK,25.1,Yes,Never,Moderate,Moderate,Yes,II,26.4,7.3
+P10597,2012,78.0,F,U.K.,26.3,No,Never,Moderate,Low,NO,III,101.6,10.1
+P10072,2003,54.0,Female,india,22.5,Yes,Current,Low,Moderate,Yes,III,62.4,6.9
+P10664,2012,72.0,Female,Canada,26.7,Yes,Never,Low,Moderate,NO,II,68.6,14.8
+P10832,2013,45.0,Female,India,21.5,NO,Current,None,Moderate,Yes,II,52.2,8.4
+P10195,2009,29.0,Female,India,31.6,yes,Never,Low,Moderate,Yes,stage ii,65.5,13.1
+P10045,2008,73.0,Female,India,22.0,No,Never,None,High,Yes,III,105.8,10.6
+P10108,2010,75.0,Female,U.K.,28.1,No,Former,nan,Low,No,I,74.4,6.5
+P10134,2002,37.0,Female,Australia,25.2,nan,Former,Low,low,No,III,42.4,6.3
+P10985,2009,43.0,F,Canada,,No,Former,Low,Moderate,No,Stage 1,42.2,6.3
+P10042,2018,54.0,Female,Germany,28.3,NO,current,Moderate,Moderate,nan,III,65.5,12.0
+P10621,2022,60.0,Female,Australia,26.0,yes,Never,Low,Low,No,IV,91.8,19.2
+P10444,2012,68.0,Female,UK,32.3,NO,Current,Low,Moderate,Yes,III,124.8,10.6
+P10313,2001,61.0,Female,Canada,28.2,No,Former,None,Moderate,Yes,Stage 1,65.5,2.7
+P10292,2023,34.0,Female,U.K.,22.6,Yes,Never,Moderate,Moderate,Yes,I,41.0,9.6
+P10661,2016,44.0,Female,India,20.3,No,Never,None,HIGH,No,Stage 1,34.0,5.2
+P10573,2016,43.0,Female,india,34.5,nan,Never,Low,Moderate,nan,II,78.0,11.2
+P10735,2017,,Female,Australia,21.4,No,never,Low,Moderate,No,III,90.9,5.2
+P10165,2018,59.0,F,Germany,16.7,yes,Never,None,Low,No,II,54.4,1.7
+P10076,2001,59.0,Female,india,,No,nan,None,Moderate,Yes,Stage 1,66.6,14.4
+P10927,2014,50.0,Female,Bangladesh,29.9,yes,Never,Moderate,Low,Yes,III,27.1,8.9
+P10600,2003,46.0,Female,U.K.,31.8,Yes,Never,nan,Moderate,Yes,III,58.0,7.5
+P10266,2024,69.0,female,Bangladesh,25.2,yes,current,none,Moderate,nan,nan,74.6,19.3
+P10649,2017,61.0,Female,USA,29.4,No,never,None,Moderate,No,II,50.8,3.2
+P10152,2006,51.0,Female,UK,20.6,nan,Never,None,Low,Yes,II,69.7,6.2
+P10845,2001,37.0,F,india,25.7,No,Former,Low,Moderate,No,II,29.3,8.9
+P10667,2005,31.0,female,Germany,18.4,nan,Never,None,Low,NO,IV,24.1,9.3
+P10906,2013,41.0,Female,Bangladesh,34.9,nan,Never,None,Moderate,No,III,38.1,13.9
+P10338,2013,41.0,female,Bangladesh,30.8,No,Never,Low,Moderate,Yes,III,79.1,8.8
+P10275,2019,49.0,Female,USA,25.6,No,Current,Moderate,High,NO,II,46.1,6.1
+P10786,2004,37.0,female,USA,31.9,No,Former,High,Low,yes,nan,77.8,13.0
+P10417,2022,65.0,female,Canada,23.7,No,Never,none,Low,Yes,III,89.7,17.9
+P10627,2009,31.0,Female,USA ,23.2,nan,Never,Moderate,Moderate,No,II,67.5,12.6
+P10771,2020,,female,india,,No,Former,Moderate,Low,No,III,29.8,2.2
+P10676,2012,70.0,Female,UK,26.1,No,nan,High,low,NO,stage ii,55.7,13.1
+P10745,2012,60.0,F,UK,30.2,yes,current,Moderate,Moderate,Yes,II,60.2,8.5
+P10499,2020,69.0,Female,Bangladesh,25.8,Yes,Never,Low,Low,Yes,I,60.6,14.1
+P10479,2004,51.0,Female,Germany,25.8,No,Former,Low,Moderate,Yes,II,56.7,5.5
+P10301,2003,56.0,F,Bangladesh,23.2,Yes,Current,None,Moderate,Yes,IV,59.2,6.7
+P10509,2001,51.0,Female,India,,nan,current,Moderate,Moderate,No,II,34.2,5.1
+P10813,2006,57.0,Female,Bangladesh,33.1,Yes,current,Moderate,Low,Yes,II,84.6,13.8
+P10357,2011,56.0,Female,Canada,33.9,NO,Never,Moderate,Low,Yes,II,80.1,17.1
+P10903,2004,75.0,female,Canada,27.4,No,Never,Low,Moderate,Yes,II,74.9,16.7
+P10755,2024,62.0,Female,India,21.4,Yes,Never,Low,Moderate,No,II,52.1,6.8
+P10871,2010,54.0, FEMALE,UK,20.1,Yes,Never,None,High,nan,I,72.5,6.8
+P10884,2007,61.0,Female,india,29.8,NO,Never,High,Moderate,Yes,III,82.7,17.0
+P10171,2020,42.0,Female,Canada,31.5,No,Former,Moderate,Moderate,Yes,I,58.2,4.5
+P10070,2021,40.0,F,Canada,26.9,No,Current,Low,Low,Yes,I,43.5,3.1
+P10224,2001,57.0,Female,USA ,29.8,No,Current,Moderate,low,nan,I,53.1,13.2
+P10318,2003,67.0,F,india,,NO,Former,None,High,No,III,75.8,17.8
+P10394,2010,68.0,Female,Germany,34.4,nan,Never,Moderate,Moderate,No,III,38.4,5.6
+P10836,2006,,Female,USA ,32.6,Yes,Never,None,Low,No,III,86.8,18.4
+P10551,2007,43.0,Female,Australia,31.8,No,Current,None,Moderate,Yes,II,30.1,2.0
+P10534,2011,57.0,Female,india,30.1,No,never,Moderate,Low,Yes,I,55.5,5.4
+P10104,2000,54.0,Female,USA ,19.3,Yes,never,Moderate,Low,NO,III,65.7,6.1
+P10904,2008,62.0,Female,UK,18.5,No,Never,Low,Moderate,Yes,II,92.1,5.5
+P10550,2016,66.0,F,india,21.2,Yes,Current,Moderate,nan,nan,Stage 1,77.8,8.0
+P10362,2008,55.0,Female,Australia,26.7,nan,Former,Moderate,Moderate,No,II,63.1,9.7
+P10995,2024,44.0,F,USA,30.2,No,Never,Moderate,low,Yes,IV,56.2,15.6
+P10958,2024,55.0,F,UK,23.0,nan,never,Low,Low,No,II,54.5,4.5
+P10710,2014,71.0,Female,Australia,28.5,Yes,Former,Low,Low,No,II,61.0,7.6
+P10970,2002,41.0,Female,india,16.0,No,Never,High,Moderate,Yes,II,18.2,3.4
+P10944,2013,27.0,female,USA,18.4,No,current,Moderate,Moderate,NO,III,39.8,6.6
+P10978,2001,67.0,F,Bangladesh,30.0,No,never,None,Moderate,No,Stage 1,58.1,1.6
+P10590,2008,56.0,female,USA,25.4,No,Never,None,High,Yes,II,43.3,7.9
+P10777,2001,52.0,Female,Germany,27.0,NO,never,None,Low,yes,I,68.4,15.9
+P10433,2010,48.0,Female,Australia,22.3,Yes,Never,Moderate,High,No,I,61.0,6.8
+P10194,2018,69.0,Female,india,33.4,No,never,None,Moderate,No,III,71.9,15.2
+P10349,2000,40.0, FEMALE,india,28.9,yes,Never,None,Moderate,No,III,64.8,13.0
+P10004,2007,41.0,Female,USA ,28.9,No,never,High,High,Yes,III,68.6,13.1
+P10502,2000,47.0,Female,Bangladesh,18.2,No,nan,Low,nan,Yes,II,62.9,4.4
+P10061,2002,23.0,Female,UK,27.0,No,Never,Moderate,High,No,II,52.5,15.1
+P10166,2021,63.0,Female,Germany,25.7,No,Never,Moderate,Low,yes,I,79.8,6.2
+P10239,2005,54.0,female,Canada,27.6,NO,Former,Moderate,Moderate,yes,III,80.9,14.7
+P10376,2024,43.0,F,India,26.5,NO,Never,Moderate,Low,No,I,68.7,18.6
+P10446,2014,39.0,Female,Canada,25.8,No,Former,Moderate,Moderate,No,II,19.1,0.5
+P10097,2014,56.0,Female,Bangladesh,26.2,nan,Never,High,Moderate,NO,II,53.9,10.3
+P10009,2010,51.0,Female,UK,21.1,No,Never,Low,High,nan,IV,63.9,11.1
+P10157,2022,20.0,female,U.K.,27.6,No,Former,Low,Low,No,I,61.3,11.3
+P10784,2005,45.0,Female,U.K.,16.0,No,Current,Low,Moderate,Yes,nan,38.4,2.4
+P10971,2008,25.0,Female,India,29.2,Yes,current,None,Moderate,No,III,15.9,0.5
+P10808,2000,56.0,Female,Australia,26.2,Yes,Never,Moderate,low,Yes,Stage 1,44.4,3.1
+P10752,2018,45.0,Female,U.K.,30.0,No,Never,High,Low,yes,nan,39.0,3.6
+P10481,2022,42.0,female,Australia,29.5,nan,Never,Low,Low,No,stage ii,33.3,2.5
+P10247,2015,55.0,Female,USA ,32.3,No,Current,High,Low,No,II,72.4,6.9
+P10999,2020,62.0,Female,India,28.6,nan,Never,Moderate,Moderate,Yes,I,78.9,13.6
+P10380,2007,49.0,Female,USA ,21.0,yes,Never,Moderate,High,Yes,II,38.7,10.0
+P10967,2024,38.0,Female,U.K.,20.9,No,Never,None,nan,Yes,II,19.5,5.5
+P10652,2004,49.0,Female,Australia,23.9,No,Former,High,High,No,I,16.9,2.5
+P10608,2019,42.0,female,UK,16.0,No,never,None,nan,Yes,III,60.1,3.4
+P10156,2004,70.0, FEMALE,Canada,35.5,nan,Never,None,Moderate,NO,II,81.0,23.5
+P10425,2021,74.0,Female,india,26 kg/m2,Yes,Never,High,Low,NO,I,59.4,14.0
+P10492,2016,57.0,Female,UK,30.9,No,Never,Low,Low,Yes,III,67.4,13.7
+P10521,2022,40.0,Female,U.K.,30.9,NO,Former,nan,Moderate,No,III,81.2,11.4
+P10940,2006,58.0,Female,Bangladesh,37.2,NO,Former,Low,Moderate,NO,II,92.2,10.1
+P10232,2023,69.0,Female,Germany,18.5,yes,Former,None,Moderate,Yes,I,58.9,13.4
+P10956,2009,69.0,Female,Germany,35.2,Yes,Never,Moderate,Low,Yes,II,56.2,2.9
+P10516,2012,66.0, FEMALE,U.K.,27.7,nan,Never,Low,Moderate,yes,IV,58.2,15.9
+P10060,2014,43.0,Female,UK,30.0,NO,Never,Low,Moderate,No,III,50.5,6.1
+P10138,2014,62.0, FEMALE,india,28.0,No,never,High,nan,Yes,III,47.1,0.5
+P10382,2023,63.0,Female,U.K.,17.5,Yes,Former,None,low,No,I,25.4,5.3
+P10807,2003,56.0,female,Bangladesh,33.7,No,Never,Low,High,No,III,65.7,14.9
+P10390,2016,55.0,Female,UK,29.1,No,current,None,Moderate,Yes,II,62.2,14.2
+P10883,2015,35.0,Female,U.K.,31.1,No,Former,High,Low,No,II,22.0,0.5
+P10204,2016,48.0,F,Bangladesh,27.9,Yes,Former,Low,Low,Yes,III,25.7,10.3
+P10100,2024,54.0,Female,India,23.0,No,Never,Moderate,Low,No,IV,44.1,8.1
+P10101,2006,63.0,Female,USA ,23.9,Yes,Never,Low,Moderate,Yes,III,68.2,15.4
+P10679,2019,53.0,female,india,30.7,No,Former,Moderate,Low,nan,II,46.3,0.5
+P10536,2000,56.0,Female,India,31.6,nan,never,Moderate,Low,No,I,60.7,9.9
+P10977,2021,42.0,female,Canada,19.7,No,Never,Low,low,nan,Stage 1,53.8,14.0
+P10685,2012,57.0,Female,Canada,34.3,No,current,Low,High,Yes,I,68.5,7.2
+P10430,2005,,Female,Canada,27.8,No,never,None,low,Yes,nan,53.0,19.6
+P10905,2011,60.0,Female,Bangladesh,24.3,No,Never,None,Moderate,NO,II,60.2,15.6
+P10088,2015,69.0,Female,Bangladesh,24.3,NO,current,None,Moderate,Yes,I,37.1,3.2
+P10973,2017,56.0,Female,Canada,24.2,NO,Current,Moderate,Moderate,No,I,55.4,3.2
+P10657,2012,40.0,female,USA,17.0,No,Never,Moderate,Moderate,No,II,72.2,10.4
+P10923,2007,55.0,Female,UK,28.8,Yes,Never,Low,low,No,I,41.9,4.1
+P10625,2012,39.0,Female,U.K.,,Yes,Former,High,low,Yes,I,43.0,4.5
+P10941,2002,61.0,Female,USA ,22.7,No,Current,Low,low,Yes,I,35.0,7.0
+P10936,2012,63.0,Female,Australia,30.6,No,Current,Moderate,Low,yes,I,48.5,6.2
+P10371,2020,72.0,Female,U.K.,32.9,Yes,Never,none,Low,Yes,nan,100.4,10.0
+P10052,2008,59.0,Female,Australia,23.9,No,never,None,Moderate,No,Stage 1,69.3,14.8
+P10935,2001,51.0,female,UK,27.9,No,Never,None,Low,Yes,II,80.2,11.7
+P10173,2011,52.0,Female,India,22.3,No,Never,None,Moderate,NO,II,69.8,9.2
+P10142,2004,39.0,Female,U.K.,22.8,No,Never,Moderate,Moderate,Yes,III,50.3,3.3
+P10200,2023,29.0,Female,UK,30.1,No,Never,None,Low,Yes,II,28.6,3.6
+P10823,2004,43.0,Female,Australia,21.4,No,Never,High,Moderate,nan,stage ii,50.9,5.1
+P10068,2001,64.0,Female,USA ,19.8,No,Never,Moderate,Moderate,No,III,42.9,6.0
+P10170,2024,58.0,female,U.K.,24.0,NO,Current,Low,High,No,II,73.6,8.7
+P10351,2015,52.0, FEMALE,india,23.0,yes,Former,None,Moderate,nan,nan,68.2,9.5
+P10412,2013,30.0,Female,Bangladesh,36.3,NO,Never,None,Low,yes,I,26.7,1.9
+P10484,2015,65.0,F,Germany,33.8,No,Former,Low,Moderate,Yes,II,56.5,10.8
+P10178,2024,59.0,F,Australia,30.3,No,never,Low,High,No,II,81.6,18.7
+P10554,2018,25.0,Female,Germany,24.3,No,Never,None,Moderate,No,II,45.7,6.5
+P10427,2016,49.0,Female,Australia,20.6,No,nan,Low,High,Yes,III,61.3,18.5
+P10503,2004,55.0,female,USA ,32.5,No,never,None,Low,Yes,III,57.4,10.8
+P10002,2014,47.0,Female,Bangladesh,22.3,No,Never,Moderate,Low,Yes,Stage 1,48.8,6.0
+P10013,2003,45.0,female,USA ,25.0,yes,Never,Low,Moderate,Yes,III,51.5,11.2
+P10317,2008,43.0,F,USA ,,No,Never,Moderate,low,No,I,49.4,13.4
+P10012,2020,43.0,Female,india,32.2,No,Former,None,Moderate,NO,III,42.9,4.0
+P10504,2022,39.0,F,Australia,22.2,No,Never,none,Moderate,No,I,61.7,15.2
+P10241,2010,32.0, FEMALE,Bangladesh,23.3,nan,Never,None,low,yes,Stage 1,51.6,7.0
+P10334,2018,43.0,Female,USA,39.9,No,Never,Low,Moderate,Yes,II,68.7,1.2
+P10960,2006,61.0,Female,UK,,No,Former,Moderate,Moderate,No,III,76.5,17.6
+P10216,2001,46.0,Female,Germany,25.4,Yes,Never,Low,High,yes,III,46.6,3.6
+P10549,2022,36.0,Female,UK,26.8,No,Former,None,Moderate,Yes,II,57.5,10.9
+P10118,2008,51.0,F,Germany,33.0,No,Never,None,Low,nan,II,43.1,11.0
+P10714,2014,57.0, FEMALE,India,22.9,Yes,current,High,Low,No,III,60.8,0.5
+P10162,2003,56.0,female,Germany,35.5,No,nan,Low,Moderate,Yes,IV,75.6,17.2
+P10046,2006,50.0,F,India,28.3,No,Current,Moderate,Moderate,Yes,III,53.0,14.3
+P10287,2018,27.0,F,India,,NO,Never,None,nan,NO,I,14.8,0.5
+P10505,2009,45.0,Female,India,28.2,yes,Never,Low,Moderate,Yes,II,35.4,5.2
+P10589,2002,60.0,Female,USA ,20.8,No,never,Moderate,Low,NO,Stage 1,33.0,4.6
+P10972,2012,60.0,Female,Germany,31.7,No,Never,Moderate,Moderate,No,II,94.0,7.0
+P10404,2012,46.0,Female,Australia,31.3,Yes,Former,None,Moderate,No,II,72.4,18.1
+P10037,2022,52 years,Female,India,30.4,NO,Former,Moderate,Moderate,No,II,77.4,3.9
+P10018,2020,64.0, FEMALE,U.K.,19.4,No,Former,Low,Moderate,Yes,I,67.5,4.4
+P10848,2005,27.0,Female,U.K.,33.4,No,never,Low,High,No,nan,20.1,0.5
+P10535,2002,43.0,female,USA ,24.1,nan,never,High,Moderate,Yes,II,48.0,1.9
+P10400,2002,47.0,Female,U.K.,20.2,No,never,None,Low,No,I,35.0,6.1
+P10039,2024,84.0,Female,Germany,21.0,nan,Never,None,High,nan,IV,75.2,9.4
+P10688,2024,67.0,Female,Germany,29.6,Yes,Former,None,Low,No,nan,85.8,24.3
+P10626,2020,35.0,Female,Canada,25.5,Yes,Never,None,Moderate,Yes,II,27.0,6.3
+P10690,2000,48.0,Female,USA ,23.0,NO,Never,none,Low,Yes,III,55.1,2.1
+P10381,2013,52.0,Female,Germany,24.7,No,Former,Low,low,NO,II,31.6,0.5
+P10055,2019,57.0,Female,india,20.8,No,Never,Low,High,Yes,III,47.7,16.4
+P10276,2016,67.0,F,India,24.3,No,Never,Moderate,Low,yes,II,77.4,19.5
+P10083,2013,41.0,Female,USA ,35.6,No,Never,Low,Moderate,Yes,III,40.5,11.8
+P10132,2007,32.0,Female,U.K.,30.7,No,Current,None,High,NO,II,25.2,1.3
+P10208,2001,44.0,Female,Canada,18.0,No,never,None,Low,Yes,II,27.6,11.2
+P10984,2018,54.0,female,India,28.6,yes,Never,None,low,Yes,I,67.9,17.1
+P10879,2022,46.0,Female,Bangladesh,32.7,No,current,None,Low,NO,III,75.5,5.6
+P10708,2024,32.0,Female,India,32.5,nan,Never,Low,High,Yes,Stage 1,50.9,14.0
+P10822,2011,52.0,Female,UK,20.9,No,Former,Low,Moderate,No,IV,48.4,0.5
+P10966,2019,33.0,Female,Bangladesh,21.5,No,never,Low,Moderate,No,Stage 1,5.0,0.5
+P10463,2008,46.0,Female,Bangladesh,30.1,No,never,None,Low,Yes,III,22.7,2.7
+P10168,2009,47.0,Female,india,26.0,nan,Never,Moderate,Moderate,No,I,43.2,9.2
+P10564,2024,68.0,female,Bangladesh,32.7,No,Former,None,low,Yes,Stage 1,97.3,2.3
+P10191,2008,75.0,Female,Australia,,yes,Never,None,Low,NO,I,91.6,8.2
+P10872,2010,37.0,female,USA,26.9,No,Never,High,Low,yes,I,22.8,1.4
+P10775,2012,52.0,Female,USA,23.7,Yes,Former,None,nan,No,III,36.9,11.6
+P10385,2021,,female,USA,27.6,NO,Never,none,High,No,II,42.7,0.5
+P10311,2013,36.0, FEMALE,UK,23.4,No,never,Low,High,Yes,III,17.0,0.5
+P10252,2002,,female,india,17.4,yes,Never,Moderate,Low,Yes,I,21.3,1.6
+P10043,2006,53.0,F,Canada,27.1,No,Former,None,High,Yes,III,61.1,2.4
+P10842,2017,63.0,Female,Germany,35.6,No,Never,Low,High,Yes,I,86.4,17.7
+P10648,2008,82.0,Female,Bangladesh,26.7,No,never,Low,Moderate,nan,I,93.2,16.4
+P10443,2005,56.0,Female,U.K.,34.0,No,Former,None,Moderate,nan,II,69.2,16.6
+P10659,2021,39.0,F,USA ,26.1,Yes,Never,none,High,Yes,Stage 1,70.6,4.7
+P10186,2008,73.0,F,india,24,No,nan,High,Moderate,yes,II,86.5,4.0
+P10269,2009,60.0,Female,Australia,27.2,No,Current,Moderate,Low,Yes,Stage 1,65.7,10.4
+P10880,2015,42.0,Female,Germany,32.4,No,Never,Moderate,High,No,II,56.2,9.6
+P10398,2009,50.0,Female,india,21.2,No,Never,None,Low,No,III,39.7,4.6
+P10306,2015,48.0,Female,Canada,30.4,No,Never,Moderate,Low,Yes,I,38.3,9.8
+P10089,2012,46.0,F,U.K.,36.6,nan,Never,High,Moderate,Yes,stage ii,24.7,4.8
+P10747,2012,53.0,Female,UK,,No,never,Low,Low,nan,III,52.0,6.5
+P10526,2011,31.0,Female,india,23.4,No,current,Moderate,Moderate,Yes,I,40.7,9.3
+P10647,2009,28.0,Female,Germany,25.7,No,Former,None,High,yes,IV,49.6,19.9
+P10082,2007,38.0,Female,Bangladesh,28.4,No,Current,Low,Moderate,No,II,5.0,0.5
+P10841,2001,52.0,female,Bangladesh,31.2,Yes,Former,Moderate,Low,No,II,67.3,13.3
+P10448,2022,57.0,Female,USA ,38.2,No,Former,Moderate,Moderate,No,II,91.9,17.0
+P10139,2013,50.0,Female,USA,30.3,No,Current,High,low,Yes,IV,58.8,4.9
+P10962,2011,45.0,female,Canada,27.2,No,never,High,Moderate,Yes,stage ii,35.5,0.7
+P10066,2007,49.0,F,UK,20.9,No,never,Moderate,Moderate,Yes,II,18.0,2.9
+P10096,2008,31.0,Female,Bangladesh,23.3,No,Former,None,nan,nan,I,11.0,0.5
+P10406,2024,57.0,Female,Germany,,No,Current,None,Low,Yes,II,44.3,1.9
+P10768,2014,53.0,Female,USA,33.8,Yes,Former,None,Low,yes,IV,43.6,10.3
+P10818,2017,47.0,F,Canada,27.7,No,Former,Moderate,Moderate,Yes,II,60.7,7.7
+P10552,2009,32.0,F,USA,27.5,No,nan,Moderate,High,No,III,67.4,9.0
+P10639,2009,43.0,Female,USA ,30.7,No,Never,Low,Moderate,NO,III,16.3,0.5
+P10113,2002,37.0,female,Bangladesh,30.9,No,Never,Low,Moderate,No,nan,5.0,0.5
+P10116,2009,54.0,Female,Canada,31.7,No,Never,None,Moderate,Yes,nan,40.4,1.1
+P10219,2022,72.0,female,UK,30.3,yes,nan,Low,High,Yes,II,51.0,5.6
+P10867,2005,68.0,Female,U.K.,23.2,Yes,Never,None,High,Yes,III,49.9,8.1
+P10335,2021,43.0,F,Australia,24.1,NO,Never,None,Low,No,I,53.4,3.7
+P10106,2007,49.0,Female,india,24.7,No,Never,Low,Low,No,I,27.8,6.9
+P10488,2024,56.0,Female,Canada,25.7,No,Former,None,Moderate,Yes,Stage 1,51.9,15.8
+P10653,2005,57.0,Female,india,27.6,No,never,None,Moderate,No,II,67.3,13.2
+P10369,2000,63.0,female,Canada,20.6,NO,Never,Low,Low,No,III,45.5,3.5
+P10057,2006,64.0,female,USA ,21.4,No,Current,Moderate,Moderate,Yes,II,57.7,8.0
+P10109,2018,60.0,F,U.K.,26.3,Yes,Former,None,Low,Yes,nan,83.6,6.5
+P10899,2021,68.0, FEMALE,Germany,,No,Former,None,Moderate,No,Stage 1,61.7,6.2
+P10439,2011,61.0,Female,india,25.2,No,never,Low,Moderate,Yes,I,64.2,11.3
+P10738,2003,61.0,Female,USA,26.6,NO,Never,Low,Moderate,No,III,50.9,8.9
+P10027,2021,62.0,Female,USA,28.5,No,Never,none,Low,Yes,IV,111.7,1.1
+P10614,2002,59.0, FEMALE,USA,16.0,No,Never,None,Moderate,NO,II,73.0,12.1
+P10680,2007,58.0,F,Australia,33.5,No,Former,High,High,Yes,IV,39.0,4.2
+P10949,2005,64.0,Female,Australia,17.6,Yes,Never,None,Low,No,nan,77.5,1.6
+P10415,2011,50.0,Female,India,20.1,No,never,none,Low,No,II,67.1,4.3
+P10727,2007,49.0,Female,India,25.0,No,Never,None,High,Yes,II,68.6,9.0
+P10249,2019,48.0,Female,Germany,29.7,yes,Never,Low,Moderate,Yes,II,55.7,15.0
+P10533,2004,62.0,female,Australia,22.6,Yes,Never,Moderate,Moderate,No,Stage 1,58.1,9.2
+P10223,2018,62.0,F,UK,23.9,No,Never,High,High,No,III,50.4,7.7
+P10284,2008,49.0,Female,U.K.,25.5,Yes,current,None,High,No,III,64.4,7.7
+P10751,2017,36.0,female,UK,18.2,nan,Current,Low,Moderate,Yes,nan,67.4,7.8
+P10408,2012,50.0,female,UK,25.5,NO,Former,None,Moderate,yes,III,68.6,11.6
+P10711,2008,30.0,Female,U.K.,18.6,Yes,Never,None,Moderate,No,I,5.0,0.5
+P10035,2018,62.0,F,Canada,25.7,No,Never,Low,Low,NO,II,103.8,13.7
+P10951,2018,58.0,female,Bangladesh,26.5,NO,Current,Low,Low,No,I,47.0,8.0
+P10838,2001,52.0,Female,U.K.,23.1,NO,Never,Moderate,Low,No,I,74.9,18.8
+P10665,2003,62.0,Female,U.K.,28.2,Yes,never,Moderate,Low,No,III,60.6,0.5
+P10279,2015,64.0,Female,Australia,16.2,NO,Never,None,High,No,II,24.9,6.1
+P10886,2007,46.0,female,Germany,25.4,Yes,Never,None,Moderate,Yes,IV,52.0,6.4
+P10159,2012,36.0,Female,Germany,29.5,Yes,Never,Moderate,Moderate,Yes,IV,35.6,10.7
+P10692,2020,62.0,F,Germany,28.8,No,Former,nan,Moderate,yes,II,61.9,10.4
+P10222,2000,50.0,Female,U.K.,30.9,nan,Current,Low,High,Yes,III,67.6,12.0
+P10616,2024,30.0,Female,Germany,24.5,No,Never,Moderate,Moderate,Yes,I,32.3,2.0
+P10574,2002,50.0,Female,india,22.8,No,Current,None,low,No,Stage 1,61.4,9.9
+P10987,2004,77.0,Female,Germany,27.3,No,Never,High,Moderate,No,III,59.7,2.7
+P10356,2016,68.0,Female,Bangladesh,21.6,Yes,Former,High,High,No,I,83.8,16.3
+P10662,2006,27.0,female,india,28.7,No,Current,High,Low,Yes,II,46.6,13.8
+P10014,2007,59.0,Female,India,32.5,No,Current,Low,Moderate,Yes,Stage 1,74.0,6.3
+P10866,2001,70.0,Female,USA ,22.4,No,Current,High,Moderate,NO,Stage 1,59.0,7.0
+P10897,2017,40.0,F,Australia,29.0,yes,Never,None,Moderate,Yes,II,45.7,6.9
+P10124,2000,66.0,female,UK,32.4,No,current,None,Moderate,Yes,III,92.9,23.7
+P10273,2015,54.0,Female,USA,27.0,yes,never,None,Low,Yes,III,34.2,1.1
+P10882,2021,39.0,Female,USA,18.6,Yes,never,Moderate,High,No,II,41.9,9.8
+P10702,2010,59.0,F,Canada,19.8,No,never,None,Moderate,No,III,30.6,9.2
+P10476,2000,41.0,Female,Canada,25.5,No,Current,Low,Low,Yes,Stage 1,63.3,10.3
+P10500,2006,57.0,F,India,26.9,nan,Never,Moderate,Low,yes,II,58.0,0.5
+P10296,2023,68.0,Female,Bangladesh,27.0,yes,Never,None,Moderate,No,III,54.0,7.2
+P10926,2019,68.0,Female,Australia,33.6,nan,never,Moderate,Moderate,Yes,II,97.0,7.9
+P10485,2018,60.0,F,USA,,NO,Never,None,Low,yes,II,21.0,2.2
+P10642,2005,46.0,female,USA ,25.2,No,Never,None,High,No,II,76.0,8.3
+P10655,2007,59.0,Female,UK,23.4,No,Former,Moderate,Low,Yes,III,59.2,8.7
+P10760,2012,45.0,female,Bangladesh,25.2,NO,Never,None,Low,yes,III,14.3,4.5
+P10117,2006,53.0,Female,UK,29.0,No,Never,High,Low,Yes,Stage 1,59.9,8.9
+P10933,2013,N/A,Female,Germany,30.3,No,Never,None,Moderate,Yes,II,58.4,9.0
+P10293,2021,,Female,india,,No,never,None,Moderate,NO,IV,57.2,13.9
+P10155,2003,38.0,F,India,25.2,No,Never,Low,High,Yes,II,51.9,10.0
+P10783,2022,60.0,Female,UK,21.7,Yes,Former,Low,nan,Yes,Stage 1,57.0,11.7
+P10963,2024,38.0,female,UK,27.3,No,current,Moderate,Moderate,No,II,25.1,3.3
+P10432,2021,64.0,F,UK,19.3,NO,Former,None,Moderate,nan,stage ii,62.6,3.8
+P10127,2022,22.0,female,Bangladesh,25.5,No,Former,Moderate,Moderate,NO,II,5.5,0.7
+P10458,2018,48.0,Female,India,22.0,No,Never,Low,Low,Yes,stage ii,51.7,5.7
+P10243,2015,43.0,Female,India,24.2,No,Never,nan,Moderate,Yes,II,31.1,12.0
+P10663,2024,57.0,Female,Germany,28.4,Yes,Current,Low,Moderate,yes,III,66.3,7.6
+P10945,2010,53.0,F,Canada,16.3,No,Never,None,Moderate,Yes,II,60.9,15.4
+P10557,2003,68.0,Female,Bangladesh,25.9,No,Never,Low,Moderate,Yes,stage ii,77.6,9.2
+P10414,2013,36.0,Female,india,24.3,Yes,Former,Moderate,High,No,I,38.8,11.6
+P10529,2000,54.0,F,USA,21.3,No,current,Moderate,High,Yes,IV,73.8,5.0
+P10893,2018,69.0,Female,india,25.2,No,Current,None,High,NO,III,64.1,5.9
+P10374,2002,47.0,Female,UK,26.3,No,Former,Moderate,nan,Yes,III,42.2,9.4
+P10393,2008,53.0, FEMALE,U.K.,20.6,No,never,High,Low,No,III,53.7,12.2
+P10353,2003,38.0,Female,Germany,32.4,No,Current,Low,Low,Yes,nan,47.7,2.6
+P10671,2006,59.0,Female,Canada,26.7,No,never,nan,High,Yes,Stage 1,103.4,10.0
+P10421,2022,37.0,Female,U.K.,35.3,Yes,Never,None,High,Yes,Stage 1,34.0,7.2
+P10452,2012,,F,Bangladesh,31.3,No,current,Moderate,Moderate,Yes,II,55.0,4.1
+P10102,2008,40.0,Female,USA,32.3,No,never,None,low,No,III,81.2,3.7
+P10820,2000,56.0,Female,india,21.5,No,never,None,High,Yes,IV,66.8,7.0
+P10732,2007,65.0,F,Canada,28.5,No,never,Low,High,yes,II,49.7,6.6
+P10020,2023,45.0,Female,U.K.,23.9,No,Current,Low,Moderate,Yes,III,45.9,7.2
+P10721,2022,45.0, FEMALE,india,36.4,Yes,Current,none,Moderate,Yes,II,38.4,9.0
+P10031,2009,31.0,Female,india,26.2,No,Never,None,low,NO,I,32.9,2.9
+P10563,2003,68.0,Female,U.K.,19.4,NO,Never,High,Moderate,Yes,IV,38.3,3.5
+P10244,2000,30.0,Female,U.K.,22.8,NO,Former,Low,Low,nan,IV,25.0,6.1
+P10611,2015,,Female,U.K.,19.7,Yes,Former,Moderate,Moderate,yes,I,68.9,6.7
+P10308,2002,39.0,Female,india,31.1,No,Never,Low,Moderate,No,I,53.7,12.0
+P10925,2002,41.0,F,USA,27.5,No,Current,None,Moderate,No,II,52.9,8.5
+P10091,2014,45.0,female,UK,21.3,No,never,Low,low,No,II,5.0,3.0
+P10891,2002,63.0,Female,Bangladesh,35.0,Yes,never,High,low,NO,I,71.4,7.0
+P10053,2020,65.0,F,USA ,unknown,Yes,Former,Moderate,Low,Yes,III,85.0,10.4
+P10456,2016,,Female,U.K.,32.2,No,Never,Low,Moderate,No,II,46.0,5.8
+P10460,2004,50.0,Female,Bangladesh,23.8,nan,Never,None,Moderate,Yes,II,70.0,6.2
+P10898,2009,60.0,Female,Canada,24.6,No,Never,None,Moderate,No,III,59.8,8.3
+P10435,2000,52.0,Female,Australia,22.9,Yes,Never,High,Moderate,nan,I,75.6,3.4
+P10726,2015,44.0,female,U.K.,30.4,Yes,Never,None,Low,Yes,I,56.7,3.5
+P10441,2006,60.0,female,Australia,24.8,No,Never,Moderate,Low,No,Stage 1,46.7,8.3
+P10445,2019,58.0,Female,India,25.5,No,Never,Moderate,Low,No,II,53.8,12.4
+P10763,2023,60.0,female,Canada,20.5,NO,Never,None,Moderate,Yes,I,56.5,6.3
+P10457,2023,65.0,Female,USA,23.8,No,never,None,HIGH,Yes,III,17.7,5.8
+P10264,2010,63.0,Female,India,21.7,No,Never,High,Low,Yes,I,51.5,6.6
+P10678,2017,44.0,female,U.K.,21.7,NO,Never,Low,High,No,III,30.7,9.2
+P10541,2011,66.0,F,Canada,30.3,No,Current,Low,low,No,nan,74.7,13.3
+P10624,2006,54.0,Female,UK,29.2,NO,Never,Moderate,Low,No,III,42.6,7.0
+P10261,2017,49.0,Female,U.K.,35.2,No,Never,None,Moderate,Yes,I,41.4,7.5
+P10069,2005,53.0,F,UK,38.6,Yes,nan,Low,Moderate,Yes,III,33.8,1.8
+P10029,2024,55.0,female,Canada,33.5,No,Never,nan,High,Yes,I,58.3,3.9
+P10918,2010,55.0,Female,Australia,35.0,nan,never,Moderate,Moderate,Yes,III,114.9,13.2
+P10229,2003,60.0,Female,USA ,27.0,Yes,Never,None,Moderate,No,II,29.0,6.3
+P10496,2011,53.0,Female,U.K.,25.1,No,Never,Moderate,Low,Yes,II,65.7,9.5
+P10734,2007,58.0,Female,Bangladesh,23.7,No,current,None,Low,NO,II,65.8,9.3
+P10442,2003,40.0,Female,UK,28.6,No,never,Low,Low,No,II,43.9,2.5
+P10326,2023,46.0, FEMALE,U.K.,27.5,No,current,Moderate,High,Yes,III,51.6,13.0
+P10542,2012,23.0,Female,UK,26.2,Yes,Former,None,Moderate,Yes,Stage 1,13.0,4.9
+P10694,2011,62.0,F,india,25.7,No,Former,Moderate,Low,No,I,73.2,3.5
+P10862,2016,31.0,Female,Germany,23.3,No,Never,Low,Low,Yes,II,5.0,6.6
+P10913,2014,27.0,F,Bangladesh,21.6,No,never,None,Moderate,Yes,II,50.9,7.4
+P10331,2000,66.0,Female,U.K.,22.8,No,nan,Low,Moderate,No,II,62.3,8.0
+P10689,2023,,Female,Bangladesh,20.2,No,Former,Low,High,No,III,41.7,2.4
+P10158,2006,25.0,female,Bangladesh,22.5,yes,Former,None,Moderate,Yes,I,29.7,0.5
+P10424,2024,36.0,Female,Germany,23.2,No,Never,Low,Moderate,Yes,II,16.1,4.6
+P10605,2008,61.0,Female,UK,27.5,yes,never,None,Low,nan,III,75.1,6.5
+P10487,2021,46.0,female,Canada,26.9,Yes,never,Moderate,Moderate,NO,Stage 1,34.6,4.9
+P10316,2015,82.0,female,Germany,22.1,No,never,None,Moderate,Yes,II,84.9,13.4
+P10262,2007,66.0,Female,Australia,21.4,No,Never,nan,Moderate,Yes,II,85.5,15.7
+P10098,2012,38.0,F,U.K.,23.4,yes,Never,Moderate,Moderate,NO,II,40.9,8.0
+P10919,2015,50.0,Female,USA,25.0,NO,Never,High,Moderate,No,stage ii,54.1,10.3
+P10602,2008,55.0,Female,UK,27.1,Yes,Former,Low,Low,No,II,40.6,0.5
+P10943,2022,66.0,Female,USA,21.4,NO,Never,None,High,NO,II,82.3,7.8
+P10955,2004,40.0,F,U.K.,24.6,Yes,Former,Moderate,Moderate,No,III,45.9,5.2
+P10058,2011,49.0,Female,Australia,27.7,Yes,Never,High,Moderate,NO,III,48.8,6.9
+P10682,2006,68.0,female,USA ,27.7,yes,nan,Low,Moderate,yes,nan,91.1,0.5
+P10749,2002,48.0,F,Bangladesh,31.8,Yes,current,Low,Moderate,yes,Stage 1,56.6,11.9
+P10599,2016,56.0,Female,india,27.6,No,never,None,Moderate,nan,III,42.4,11.6
+P10795,2009,48.0,F,india,29.2,nan,Never,nan,Moderate,nan,I,59.7,5.4
+P10251,2018,51.0,Female,USA,39.9,No,Never,None,Moderate,No,II,68.0,7.1
+P10040,2002,29.0,Female,U.K.,28.5,No,Never,Moderate,Low,No,II,52.1,12.5
+P10115,2004,77.0,Female,UK,26.5,Yes,Never,None,Moderate,NO,II,94.3,6.7
+P10581,2022,58.0,Female,india,22.7,No,Never,Moderate,Low,yes,III,68.4,8.4
+P10015,2023,55.0,Female,India,16.8,nan,Never,None,High,NO,IV,35.3,1.0
+P10553,2001,48.0,Female,Australia,25.1,No,Never,Low,High,Yes,IV,50.9,2.9
+P10814,2001,43.0,Female,Bangladesh,35.6,No,Never,Low,Low,No,II,77.7,19.0
+P10959,2016,34.0,Female,U.K.,24.0,NO,Never,Low,Low,yes,nan,54.1,8.7
+P10746,2015,40.0, FEMALE,India,21.7,No,Former,None,Moderate,yes,II,44.2,8.2
+P10258,2000,29.0,Female,USA ,37.0,Yes,nan,Low,Low,No,II,47.7,6.4
+P10576,2003,50.0,Female,U.K.,32.9,yes,never,Moderate,Moderate,Yes,II,78.7,10.3
+P10084,2022,72.0,F,India,26.1,Yes,Current,None,High,Yes,II,76.3,13.2
+P10265,2024,60.0,Female,Germany,26.7,No,Current,None,Moderate,Yes,III,65.2,20.3
+P10801,2008,39.0,female,USA,26.9,No,Never,Low,low,Yes,I,42.3,6.9
+P10141,2000,28.0,Female,India,20.7,No,current,High,High,Yes,nan,33.4,6.9
+P10175,2019,43.0,Female,India,24.4,No,Never,Low,Low,Yes,II,56.8,9.1
+P10917,2023,48.0,F,USA,22.1,No,never,None,Moderate,Yes,I,14.0,0.5
+P10607,2013,73.0,Female,India,22.8,No,Never,High,low,nan,II,95.0,2.6
+P10179,2006,38.0,Female,Canada,32.8,No,Never,Moderate,Moderate,Yes,III,34.1,5.6
+P10453,2017,52.0,Female,Germany,32.0,yes,Current,Moderate,Moderate,No,nan,67.7,11.3
+P10980,2007,54.0,female,U.K.,31.8,No,Never,High,High,No,II,85.8,5.7
+P10715,2000,42.0,F,Australia,23.5,Yes,never,Low,Low,yes,I,25.4,5.4
+P10087,2020,63.0,F,Australia,26.2,No,Former,Moderate,Moderate,Yes,III,100.7,23.6
+P10480,2021,50.0,Female,USA,26.7,yes,Never,High,Low,Yes,II,88.0,16.1
+P10256,2019,38.0,Female,Germany,30.9,No,never,None,low,yes,Stage 1,22.1,3.4
+P10601,2011,53.0,Female,UK,,No,never,nan,Low,Yes,II,92.5,6.0
+P10387,2001,34.0,female,Australia,31.0,No,nan,nan,High,yes,I,32.7,5.6
+P10363,2004,56.0,Female,india,25.7,No,Current,Low,Low,Yes,III,62.6,11.0
+P10449,2007,42.0,Female,USA ,27.5,yes,Never,Moderate,High,No,stage ii,27.5,7.4
+P10914,2024,60.0,F,USA ,28.3,Yes,Never,Moderate,High,Yes,II,64.6,4.0
+P10774,2016,63.0,female,Germany,28.9,No,Never,High,Moderate,yes,I,53.3,15.5
+P10367,2020,61.0,female,USA,22.9,No,Current,High,Low,NO,II,65.0,5.6
+P10212,2016,31.0,Female,india,27.8,No,Never,Moderate,High,yes,Stage 1,96.5,12.5
+P10289,2015,66.0,female,USA,40.2,No,current,Moderate,Moderate,Yes,III,98.0,15.6
+P10756,2001,53.0,Female,Germany,N/A,No,nan,Low,High,No,II,61.3,0.5
+P10469,2001,45.0,female,india,28.7,No,Former,Moderate,Low,yes,II,69.7,12.1
+P10890,2002,unknown,Female,india,22.2,No,current,nan,Moderate,yes,Stage 1,42.6,0.5
+P10336,2022,83.0,Female,india,16.7,Yes,Never,None,Low,No,III,53.9,9.4
+P10556,2006,49.0,Female,UK,28.5,No,Current,None,Moderate,No,nan,47.4,11.1
+P10853,2009,41.0,Female,USA ,24.0,No,Former,Low,Low,No,III,38.3,10.5
+P10982,2016,81.0,Female,India,19.5,yes,Never,Moderate,Low,No,I,92.0,16.4
+P10007,2018,61.0,Female,Germany,29.4,yes,Never,None,low,Yes,III,63.1,15.1
+P10744,2019,39.0,Female,UK,31.7,No,Former,Low,High,Yes,I,52.4,7.3
+P10695,2012,45.0,Female,Canada,22.1,NO,Former,Moderate,Low,Yes,IV,63.5,5.7
+P10833,2001,37.0,Female,USA,21.0,No,Never,None,High,Yes,stage ii,48.1,5.3
+P10517,2003,51.0,Female,UK,33.3,No,Never,Low,Moderate,No,III,57.2,10.2
+P10806,2012,20.0,female,U.K.,22.9,Yes,Current,Low,Low,No,III,28.3,2.0
+P10988,2005,73.0,F,USA,24.6,No,Never,None,low,No,III,69.3,8.8
+P10143,2022,59.0,F,USA,27.5,Yes,Never,None,Low,NO,II,59.7,3.4
+P10789,2002,69.0,F,Canada,26.1,No,never,None,High,NO,III,49.9,8.1
+P10559,2017,34.0,Female,Australia,26.6,No,Former,Low,High,No,III,5.0,0.5
+P10803,2000,53.0,F,U.K.,26.1,No,Never,None,Low,No,II,57.6,15.7
+P10359,2020,37.0,Female,Australia,20.4,No,Never,None,Low,Yes,II,15.7,8.1
+P10494,2019,44.0,Female,USA ,25.7,Yes,Never,Moderate,Moderate,Yes,II,44.0,5.4
+P10099,2000,, FEMALE,USA,29.5,yes,Never,None,Low,yes,I,45.5,6.1
+P10059,2007,69.0,F,USA ,26.9,No,never,Low,Moderate,NO,III,88.9,7.1
+P10950,2002,44.0,Female,U.K.,23.0,nan,never,Low,Moderate,Yes,III,53.7,13.5
+P10011,2023,56.0,female,india,27.8,Yes,Never,None,High,Yes,II,60.3,3.7
+P10538,2007,31.0,female,UK,25.7,NO,Never,None,Moderate,Yes,II,29.8,7.5
+P10802,2013,59.0,Female,india,16.0,No,Never,High,Moderate,yes,II,62.5,18.4
+P10673,2018,55.0,female,USA,23.6,Yes,never,Low,Moderate,Yes,II,94.8,23.9
+P10074,2017,41.0,F,UK,24.4,No,Never,High,Moderate,No,II,54.1,5.6
+P10548,2002,62.0,female,Australia,27.5,No,Former,Moderate,High,No,II,50.5,4.2
+P10584,2016,25.0,female,Australia,22.1,No,Never,None,High,No,Stage 1,18.4,2.4
+P10086,2007,47.0,F,USA,20.2,No,Current,None,Moderate,Yes,II,39.9,0.5
+P10188,2006,43.0,Female,india,32.5,nan,Never,None,Moderate,Yes,IV,46.2,9.9
+P10975,2003,71.0,Female,India,31.5,Yes,never,Low,Moderate,No,I,97.2,23.9
+P10177,2022,50.0,Female,Australia,16.4,nan,Former,None,High,No,Stage 1,47.1,7.8
+P10641,2016,67.0,F,india,25.3,No,Never,Low,High,Yes,I,60.7,10.1
+P10937,2013,60.0,F,Australia,25.2,Yes,Never,None,High,Yes,IV,48.0,9.3
+P10190,2007,30.0,Female,india,24.5,Yes,Never,Low,low,Yes,II,32.5,2.2
+P10737,2008,36.0,Female,USA,28.7,No,Never,None,Moderate,No,II,38.0,0.6
+P10413,2015,47.0,F,USA ,32.1,Yes,Never,High,Low,Yes,I,44.7,0.5
+P10618,2020,66.0,Female,Germany,,NO,never,Moderate,Low,No,I,54.8,8.8
+P10719,2002,66.0,Female,India,25.6,nan,Never,none,Moderate,Yes,III,59.7,5.7
+P10245,2008,65.0,F,Bangladesh,26.7,No,Never,None,Low,yes,stage ii,53.6,4.8
+P10217,2001,59.0,Female,U.K.,,nan,Never,None,Moderate,NO,IV,93.1,7.4
+P10604,2011,38.0,Female,Canada,25.3,No,Former,Low,Moderate,Yes,II,43.5,3.8
+P10997,2020,61.0,Female,UK,35.2,yes,Former,None,High,NO,IV,94.5,25.1
+P10401,2017,54.0,Female,Canada,22.2,nan,Former,Low,low,Yes,II,42.1,0.5
+P10812,2007,39.0,Female,India,27.5,No,Never,Low,Moderate,NO,III,46.4,11.2
+P10024,2020,46.0,Female,UK,31.7,No,Never,Moderate,Moderate,Yes,Stage 1,60.4,3.1
+P10282,2004,38.0,Female,UK,22.0,NO,Never,None,High,Yes,III,21.7,7.6
+P10280,2011,34.0,Female,Bangladesh,28.8,nan,Never,None,Moderate,Yes,Stage 1,28.2,6.6
+P10231,2010,42.0,Female,UK,25.0,No,Never,Moderate,Low,NO,I,23.5,0.5
+P10851,2014,51.0,Female,Germany,,nan,never,None,Moderate,Yes,III,61.1,14.4
+P10473,2007,52.0,Female,india,26.4,No,Current,Low,High,No,II,61.9,13.3
+P10221,2000,59.0,Female,Canada,28.1,Yes,nan,Low,Moderate,Yes,II,76.5,9.6
+P10472,2024,83.0,Female,india,22.4,No,nan,none,Moderate,Yes,I,48.8,5.0
+P10815,2021,51.0,Female,India,26.7,NO,never,none,Moderate,yes,I,53.7,8.5
+P10391,2007,47.0,Female,india,16.3,No,Former,High,Moderate,Yes,II,54.3,3.9
+P10228,2022,33.0,Female,U.K.,21.9,No,Current,Low,Moderate,Yes,IV,23.9,1.0
+P10623,2024,49.0,Female,USA,26.3,NO,Current,Low,Moderate,Yes,Stage 1,77.6,9.9
+P10859,2023,55.0,Female,Canada,26.9,Yes,Former,None,High,No,nan,69.0,12.4
+P10759,2017,55.0,Female,UK,30.6,No,Never,Moderate,Moderate,NO,III,72.4,8.7
+P10776,2000,55.0,F,india,29.3,No,Never,High,Moderate,yes,I,40.4,3.2
+P10698,2020,55.0,Female,USA ,22.5,Yes,Former,Low,High,yes,Stage 1,34.7,7.9
+P10870,2012,,F,India,31.2,No,Never,None,Moderate,Yes,Stage 1,18.4,0.5
+P10370,2019,65.0,Female,Australia,18.4,No,Former,Moderate,Moderate,No,I,49.0,1.8
+P10911,2008,35.0,Female,Germany,33.0,No,Never,None,Moderate,NO,stage ii,24.3,10.4
+P10498,2015,49.0,Female,Germany,18.8,Yes,Former,none,Moderate,No,Stage 1,57.5,9.0
+P10300,2007,64.0,Female,India,24.5,No,Former,Low,Moderate,Yes,I,75.3,0.8
+P10857,2003,22.0,Female,U.K.,18.2,Yes,never,None,Low,No,II,53.9,8.8
+P10593,2019,50.0,F,india,16.0,Yes,Never,None,Low,Yes,I,52.7,6.0
+P10437,2020,49.0,Female,india,16.0,No,current,None,low,No,I,56.7,13.9
+P10105,2011,85.0,Female,Bangladesh,27.0,No,Former,Low,Low,No,stage ii,69.1,14.4
+P10333,2011,47.0,female,Bangladesh,23.3,yes,Former,Low,High,No,I,52.8,12.2
+P10568,2009,48.0,Female,Bangladesh,24.6,No,Never,nan,Moderate,Yes,I,51.3,8.8
+P10934,2023,51.0,Female,UK,17.9,yes,never,Moderate,Moderate,nan,stage ii,50.1,9.1
+P10024,2020,46.0,Female,UK,31.7,No,Never,Moderate,Moderate,Yes,Stage 1,60.4,3.1
+P10946,2014,76.0,female,Bangladesh,29.2,yes,never,Moderate,Low,No,stage ii,59.2,8.0
+P10163,2012,49.0,F,Canada,28.3,NO,Never,None,Low,Yes,I,79.2,5.6
+P10634,2010,54.0,F,Bangladesh,28.1,No,Never,None,High,No,stage ii,44.0,12.7
+P10411,2007,66.0,Female,Germany,31.0,NO,nan,Moderate,Moderate,No,IV,71.9,19.1
+P10364,2023,64.0,Female,india,19.4,No,Never,High,Moderate,NO,III,91.5,10.4
+P10794,2004,84.0,Female,Australia,23.8,No,Never,Low,Low,Yes,II,76.1,12.3
+P10699,2015,42.0, FEMALE,U.K.,28.2,No,never,High,Moderate,No,II,41.5,0.5
+P10399,2022,47.0,Female,Bangladesh,22.1,No,Never,None,Low,No,I,10.3,2.7
+P10965,2012,71.0,Female,USA,28.1,yes,Never,Moderate,Moderate,NO,IV,91.0,5.3
+P10032,2015,50.0,Female,U.K.,27.5,No,Never,None,low,No,II,90.9,21.8
+P10953,2024,52.0,Female,U.K.,26.4,Yes,Never,None,Moderate,No,III,70.9,11.2
+P10954,2022,63.0,Female,USA ,27.8,No,Current,None,High,No,II,58.4,14.6
+P10847,2024,52.0,Female,U.K.,25.7,No,never,None,Low,Yes,II,48.5,7.1
+P10343,2021,66.0,Female,USA ,22.8,Yes,never,High,High,Yes,III,94.8,4.6
+P10802,2013,59.0,Female,india,16.0,No,Never,High,Moderate,yes,II,62.5,18.4
+P10588,2024,40.0,Female,Germany,18.9,No,Never,Moderate,HIGH,No,II,18.0,6.4
+P10531,2018,36.0,female,Canada,32.1,Yes,Former,High,High,Yes,II,54.5,3.0
+P10034,2014,44.0,Female,Germany,16.0,No,Never,Moderate,Moderate,Yes,IV,27.6,4.4
+P10817,2002,47.0,Female,UK,27.8,Yes,Former,Low,Low,No,II,63.4,12.7
+P10314,2021,50.0,Female,U.K.,22.3,NO,nan,High,Moderate,Yes,IV,50.6,10.9
+P10236,2004,79.0,Female,Canada,28.6,NO,Former,Low,High,NO,II,78.2,9.9
+P10750,2005,69.0, FEMALE,Bangladesh,23.6,No,Current,Moderate,HIGH,NO,II,67.0,15.6
+P10861,2009,37.0,F,Australia,23.4,No,Never,None,Low,Yes,stage ii,5.0,6.9
+P10095,2012,65.0,Female,Germany,26.8,nan,Former,Moderate,Low,No,II,60.6,0.5
+P10185,2012,55.0,Female,USA ,27.2,Yes,Current,nan,Low,yes,nan,92.5,1.7
+P10572,2002,53.0,Female,UK,31.4,nan,Former,Moderate,Moderate,Yes,I,80.2,1.4
+P10910,2012,44.0,Female,Canada,34.3,No,Never,Low,Moderate,nan,II,75.0,18.6
+P10455,2018,59.0,Female,Bangladesh,22.8,NO,Never,Moderate,Moderate,No,I,68.0,13.0
+P10565,2020,51.0,Female,U.K.,24.9,Yes,Never,None,Moderate,NO,III,79.8,8.5
+P10358,2013,69.0,Female,U.K.,25.2,No,Current,None,Moderate,No,stage ii,48.4,5.7
+P10471,2015,47.0,Female,Germany,27.6,No,Former,Moderate,Moderate,NO,I,59.7,7.9
+P10332,2015,61,female,USA,18.0,No,Current,Low,High,No,I,35.9,5.9
+P10609,2018,56.0,Female,USA ,27.8,Yes,Current,Low,nan,No,I,53.6,10.3
+P10302,2005,30.0, FEMALE,Bangladesh,19.6,No,Former,None,Moderate,NO,II,5.0,0.9
+P10339,2005,54.0,Female,Canada,32.9,Yes,Never,Low,nan,Yes,I,78.0,12.2
+P10294,2023,61.0,Female,india,22.1,Yes,Former,High,HIGH,Yes,IV,63.3,11.7
+P10030,2016,85.0,female,Germany,20.9,No,Never,nan,Moderate,No,I,42.2,4.4
+P10996,2000,64.0,Female,UK,27.1,nan,current,None,Moderate,No,Stage 1,68.3,10.1
+P10797,2018,59.0,Female,Bangladesh,20.4,Yes,Never,Low,Moderate,Yes,IV,75.6,4.7
+P10754,2014,53.0,female,india,22.8,No,Former,None,Moderate,No,III,48.9,0.5
+P10198,2014,68.0,Female,Bangladesh,31.6,Yes,Current,None,High,Yes,III,100.9,0.5
+P10998,2021,20.0,Female,U.K.,25.1,Yes,Never,None,Low,No,nan,41.9,12.8
+P10145,2006,50.0,Female,UK,27.7,No,Former,None,HIGH,Yes,II,68.8,14.8
+P10431,2014,49.0,Female,UK,31.7,No,Never,Moderate,Moderate,Yes,III,67.6,9.4
+P10739,2021,77.0,Female,Bangladesh,30.0,Yes,Never,Low,Low,No,I,40.1,2.7
+P10928,2014,64.0,Female,Australia,,No,Current,None,Low,Yes,IV,70.7,18.8
+P10054,2001,23.0,Female,india,27.0,Yes,Current,None,Low,NO,III,27.4,5.1
+P10709,2017,55.0,Female,India,23.5,NO,Former,None,Moderate,No,I,83.8,19.3
+P10636,2014,66.0,F,U.K.,20.0,No,Never,None,Low,nan,II,56.4,7.0
+P10677,2012,,Female,Germany,20.3,Yes,Current,None,Moderate,Yes,Stage 1,45.6,14.6
+P10704,2003,47.0, FEMALE,Australia,27.7,No,Never,Low,Low,Yes,II,46.8,2.1
+P10440,2004,58.0,Female,USA ,32.5,Yes,Never,none,High,Yes,II,39.0,2.8
+P10003,2010,47.0,Female,USA,25.8,Yes,Current,None,Moderate,nan,III,31.5,7.5
+P10852,2022,67.0,Female,USA ,34.1,No,Former,None,High,Yes,II,77.4,18.0
+P10986,2008,76.0,Female,U.K.,27.4,Yes,Never,None,Low,yes,Stage 1,94.6,5.6
+P10743,2020,43.0,Female,Germany,31.3,No,Never,Low,Low,No,IV,51.5,4.2
+P10327,2007,50.0,female,UK,30.3,No,Never,None,Moderate,No,II,21.2,5.5
+P10770,2010,41.0,female,Australia,23.5,Yes,Current,None,Low,No,Stage 1,15.6,4.7
+P10696,2012,76.0,Female,India,26.4,No,Never,Low,Moderate,Yes,II,104.1,18.2
+P10129,2004,,Female,Canada,27.1,NO,never,High,low,No,I,32.4,1.7
+P10389,2001,55.0,Female,USA,19.1,No,never,Low,High,No,II,65.8,13.8
+P10075,2011,47.0,Female,USA,23.8,No,Never,Low,High,nan,I,5.0,0.5
+P10812,2007,39.0,Female,India,27.5,No,Never,Low,Moderate,NO,III,46.4,11.2
+P10830,2004,50.0,F,USA ,26.8,No,Former,Moderate,Low,Yes,II,7.8,4.0
+P10764,2000,38.0,Female,Bangladesh,30.8,yes,Never,High,Low,No,IV,57.0,12.8
+P10885,2003,67.0,Female,Germany,18.8,No,Never,nan,Low,nan,IV,74.8,7.3
+P10835,2018,48.0,female,USA ,18.9,No,never,Moderate,Low,Yes,III,6.9,0.5
+P10085,2024,57.0,F,USA,22.4,No,nan,Moderate,Low,NO,II,76.9,11.3
+P10203,2016,52.0,Female,UK,30.7,Yes,Current,Moderate,Low,No,nan,68.3,4.4
+P10613,2004,71.0,Female,Germany,29.9,nan,Never,None,Moderate,NO,II,98.2,22.4
+P10174,2011,43.0,female,india,23.7,No,Never,Low,Moderate,Yes,I,54.8,16.2
+P10056,2014,48.0,Female,India,17.7,No,Former,None,Low,No,stage ii,52.4,13.9
+P10566,2024,57.0,F,India,24.5,No,Never,Low,High,No,IV,64.9,13.5
+P10920,2016,35.0,F,Canada,34.6,No,Current,Low,Moderate,Yes,II,72.3,10.4
+P10062,2013,66.0,Female,Australia,26.0,No,Former,None,Low,No,III,66.7,12.1
+P10451,2015,48.0,Female,U.K.,25.3,yes,Current,none,Low,No,II,66.5,9.5
+P10288,2015,44.0,F,Australia,28.9,Yes,never,None,High,yes,I,73.9,8.2
+P10377,2009,58.0,Female,India,24.1,Yes,Former,None,Low,Yes,IV,36.2,6.7
+P10073,2021,59.0,Female,USA,24.9,No,Never,Low,Low,No,II,68.9,8.7
+P10909,2013,49.0,Female,Canada,26.1,nan,Current,Moderate,High,No,III,82.5,2.3
+P10961,2021,71.0,Female,USA ,21.3,Yes,Never,High,Low,No,stage ii,60.9,12.3
+P10629,2013,,Female,India,23.5,Yes,Never,None,Moderate,Yes,II,80.7,20.1
+P10723,2010,59.0,female,Australia,39.7,No,Never,None,Low,No,Stage 1,87.6,11.2
+P10791,2022,54.0,Female,USA,31.1,No,Never,Low,High,Yes,nan,65.0,9.1
+P10461,2020,43.0,Female,India,30.8,No,Never,Low,Moderate,No,II,32.1,6.7
+P10527,2017,45.0,Female,Australia,26.6,No,Never,None,Low,yes,Stage 1,42.5,7.5
+P10395,2021,33.0,female,Germany,27.8,No,Never,Moderate,Moderate,Yes,II,56.8,13.4
+P10361,2002,58.0,female,USA,24.3,No,Never,Moderate,Moderate,Yes,nan,62.7,13.4
+P10586,2012,41.0,Female,india,17.8,Yes,Current,None,low,No,stage ii,64.9,7.5
+P10021,2011,39.0,Female,India,30.4,No,current,None,Low,No,Stage 1,56.9,4.1
+P10214,2016,78.0,Female,India,25.6,No,Never,High,low,No,III,67.2,9.1
+P10310,2017,27.0,Female,UK,27.2,Yes,Former,Moderate,Low,No,III,29.6,0.6
+P10785,2016,49.0,Female,Australia,27.3,NO,nan,Moderate,Moderate,Yes,II,63.7,12.0
+P10257,2008,64.0,Female,USA ,27.7,nan,Never,Low,Low,No,II,83.7,10.1
+P10017,2021,73.0,Female,UK,28.2,yes,Never,nan,Low,nan,II,53.0,2.3
+P10192,2004,36.0,Female,USA,24.0,No,current,Moderate,Moderate,No,IV,24.8,4.9
+P10150,2012,42.0, FEMALE,Australia,32.2,No,never,Low,Low,No,II,60.0,0.8
+P10372,2022,44.0,female,india,36.0,Yes,Never,Moderate,Moderate,nan,I,80.7,8.0
+P10543,2011,55.0,Female,USA,36.4,NO,Current,Low,nan,No,III,89.9,14.2
+P10922,2000,56.0,Female,Bangladesh,,No,never,none,Low,NO,Stage 1,48.8,0.5
+P10650,2001,61.0,Female,Canada,26.5,Yes,Current,None,High,NO,IV,63.2,4.6
+P10489,2013,42.0,Female,Germany,23.0,No,Former,Low,HIGH,No,III,72.3,17.6
+P10225,2020,21.0,F,Bangladesh,24.6,NO,Current,None,Moderate,No,III,29.0,8.0
+P10111,2007,58.0,female,Germany,22.8,No,Never,Low,Moderate,Yes,III,73.1,7.5
+P10519,2023,63.0,female,India,26.8,NO,Current,None,High,Yes,II,71.0,9.7
+P10078,2003,65.0,F,Australia,31.6,NO,Current,Moderate,Moderate,Yes,I,51.1,7.6
+P10826,2015,58.0,Female,Australia,23.3,No,Former,Low,Moderate,Yes,Stage 1,63.9,7.2
+P10592,2016,66.0,F,U.K.,30.4,yes,Never,Moderate,HIGH,Yes,I,75.4,9.0
+P10474,2012,59.0,Female,U.K.,18.3,No,Current,None,High,No,II,68.0,6.5
+P10365,2016,57.0,F,Germany,32.6,No,current,None,High,yes,I,58.9,2.5
+P10595,2024,40.0,Female,U.K.,26.6,yes,Never,Moderate,Moderate,Yes,III,32.1,6.5
+P10587,2022,57.0,Female,india,27.1,No,Former,Moderate,Moderate,Yes,II,65.3,13.9
+P10846,2019,39.0,Female,USA ,29.2,No,Never,Low,High,Yes,Stage 1,19.8,5.4
+P10514,2023,45.0,Female,India,30.7,No,Current,None,High,Yes,II,62.9,7.5
+P10407,2003,45.0,Female,USA ,21.0,Yes,Current,None,Moderate,Yes,III,34.0,0.8
+P10298,2010,45.0,Female,india,26.4,NO,Former,Low,Moderate,No,III,33.7,10.8
+P10591,2016,44.0, FEMALE,UK,16.0,No,never,None,low,NO,III,23.2,1.4
+P10493,2013,61.0,Female,Bangladesh,23.4,nan,never,None,Low,Yes,I,71.3,20.7
+P10720,2015,56.0,female,Canada,18.8,No,Never,Low,Moderate,Yes,I,58.6,0.5
+P10341,2012,60.0,Female,UK,30.7,Yes,Never,None,High,No,II,32.9,0.5
+P10938,2023,52.0,female,Bangladesh,32.0,Yes,Never,Moderate,low,Yes,III,37.8,12.5
+P10193,2000,41.0,Female,USA,30.4,No,Never,None,Moderate,Yes,IV,52.2,6.2
+P10816,2021,45.0,Female,USA ,25.3,NO,Former,Low,Moderate,yes,III,47.1,7.0
+P10796,2009,44.0,female,U.K.,20.0,No,Never,None,Moderate,NO,II,56.0,11.5
+P10197,2023,34.0,female,Australia,27.1,No,current,High,Low,NO,II,54.7,5.5
+P10250,2003,78.0,F,Australia,29.8,No,Never,Low,Moderate,Yes,nan,94.7,19.4
+P10837,2005,62.0,Female,Germany,22.2,No,current,Moderate,Moderate,Yes,II,39.0,7.2
+P10651,2004,59.0,F,UK,18.4,No,Never,Low,low,No,II,76.5,19.3
+P10167,2001,35.0, FEMALE,Australia,33.0,No,Current,none,Low,No,II,68.9,12.0
+P10354,2002,,Female,India,34.4,yes,Never,Moderate,Moderate,No,III,27.1,7.5
+P10947,2012,60.0,F,Germany,27.4,No,Never,None,Moderate,Yes,III,78.2,14.7
+P10403,2023,65.0,female,USA ,29.0,No,Current,High,Moderate,Yes,III,39.9,1.3
+P10981,2007,41.0,Female,USA,,No,Never,Moderate,nan,Yes,II,47.4,2.7
+P10790,2020,53.0,F,Germany,31.9,No,never,Low,High,Yes,III,19.6,6.9
+P10827,2014,,F,Germany,30.4,NO,Former,Low,Moderate,NO,IV,101.9,16.8
+P10612,2020,56.0, FEMALE,USA,29.9,NO,Former,Low,Moderate,Yes,stage ii,84.4,3.1
+P10305,2002,62.0,Female,india,25.6,No,current,None,Moderate,Yes,stage ii,78.3,8.5
+P10990,2001,44.0,Female,india,21.0,No,Never,Low,High,Yes,III,5.0,0.5
+P10271,2006,51.0,Female,USA,29.6,No,never,Low,Low,yes,II,51.0,10.2
+P10268,2022,46.0,F,india,28.6,NO,Never,Low,Low,Yes,III,64.0,17.1
+P10154,2019,85.0,Female,UK,26.7,No,current,Low,HIGH,No,III,110.0,18.5
+P10643,2006,52.0,female,U.K.,17.3,No,Never,None,Low,No,I,56.7,6.1
+P10942,2014,82.0,Female,Bangladesh,30.7,No,Never,Low,Low,Yes,III,89.1,17.9
+P10270,2002,32.0,Female,Australia,33.9,No,Former,None,Low,No,II,42.1,2.2
+P10114,2000,35.0,female,India,21.6,yes,Never,None,Low,No,II,44.1,10.7
+P10402,2024,28.0,female,USA,26.8,yes,Former,Moderate,High,No,III,28.2,7.6
+P10729,2011,52.0,Female,USA ,24.5,No,Former,Low,Moderate,Yes,nan,69.2,9.7
+P10991,2023,63.0,female,Bangladesh,28.3,NO,Former,none,High,Yes,III,72.5,9.6
+P10889,2024,43.0,Female,India,30.1,Yes,nan,None,Moderate,nan,IV,59.7,3.2
+P10090,2017,46.0,Female,UK,35.3,No,Current,Low,High,No,II,78.0,17.1
+P10210,2016,35.0,female,Australia,27.2,Yes,Never,High,High,Yes,IV,64.5,6.8
+P10226,2011,47.0,Female,UK,28.2,No,Never,none,Low,NO,I,43.5,9.2
+P10968,2003,46.0,female,USA,27.0,Yes,Former,Low,Low,No,nan,66.9,11.6
+P10974,2014,30.0,Female,india,23.2,No,never,None,Moderate,Yes,II,17.1,4.6
+P10350,2004,41.0,Female,india,17.4,No,Never,Moderate,low,Yes,II,42.9,4.3
+P10299,2016,20.0,Female,U.K.,31.9,Yes,Never,None,Moderate,No,Stage 1,17.4,0.5
+P10151,2018,61.0,Female,USA ,33.7,Yes,Never,none,Moderate,Yes,Stage 1,75.1,22.3
+P10477,2015,52.0,Female,India,23.8,NO,Current,None,HIGH,Yes,I,70.3,5.9
+P10522,2001,32.0,Female,Canada,17.3,nan,Never,High,Low,No,I,29.8,9.9
+P10094,2024,70.0,Female,india,33.5,No,Never,None,High,No,III,63.3,10.5
+P10355,2016,41.0,Female,Bangladesh,,No,never,None,Low,Yes,III,57.9,6.3
+P10931,2013,59.0,Female,Bangladesh,23.4,No,Current,None,High,NO,IV,51.6,14.8
+P10344,2007,41.0,female,india,21.8,No,Current,None,Moderate,NO,IV,65.4,14.1
+P10672,2009,76.0,Female,USA ,29.2,No,Current,Low,Low,No,III,71.2,9.4
+P10263,2000,54.0,Female,UK,30.4,No,Never,Moderate,Low,No,III,54.9,3.4
+P10501,2003,80.0,Female,USA ,26.6,NO,Former,None,Low,Yes,III,79.9,18.8
+P10259,2007,67.0,Female,USA ,20.9,Yes,Never,None,Moderate,No,Stage 1,71.0,6.0
+P10693,2005,43.0,Female,Australia,30.1,No,Former,Low,Low,Yes,Stage 1,31.0,10.0
+P10939,2018,33.0,female,USA ,29.7,No,Never,Moderate,Moderate,Yes,III,50.1,10.3
+P10948,2017,56.0,female,Canada,24.1,No,Current,None,High,Yes,IV,54.2,12.4
+P10036,2011,66.0,Female,U.K.,31.0,nan,Never,none,Moderate,Yes,II,42.0,8.3
+P10855,2016,46.0,F,Bangladesh,23.9,Yes,Never,Low,High,No,III,15.4,7.6
+P10334,2018,43.0,Female,USA,39.9,No,Never,Low,Moderate,Yes,II,68.7,1.2
+P10894,2018,36.0,Female,Canada,24.9,No,current,Moderate,Moderate,Yes,III,54.1,5.2
+P10670,2021,39.0,F,Australia,27.3,No,Former,Moderate,Low,Yes,II,57.5,8.4
+P10983,2011,48.0,F,India,26.6,No,never,Low,Moderate,Yes,II,78.1,15.5
+P10000,2006,46.0,F,U.K.,24.3,No,Never,nan,Low,No,I,44.2,6.9
+P10041,2004,39.0,F,India,23.6,No,Never,None,Moderate,yes,I,20.4,3.7
+P10546,2018,57.0,F,Germany,29.1,No,Never,none,Moderate,Yes,stage ii,63.2,6.0
+P10144,2013,42.0,Female,USA,27.5,No,Former,None,Moderate,NO,II,27.4,5.6
+P10540,2010,50.0,Female,India,25.4,No,Never,Moderate,Moderate,Yes,II,22.5,6.1
+P10580,2023,54.0,Female,india,34.2,No,Never,Low,Moderate,Yes,II,68.0,12.4
+P10329,2002,37.0,female,USA,29.7,No,never,None,High,No,Stage 1,61.2,10.1
+P10010,2010,55.0,female,Australia,24.8,NO,Never,Low,High,Yes,IV,52.3,6.8
+P10094,2024,70.0,Female,india,33.5,No,Never,None,High,No,III,63.3,10.5
+P10487,2021,46.0,female,Canada,26.9,Yes,never,Moderate,Moderate,NO,Stage 1,34.6,4.9
+P10793,2020,55.0,F,Canada,29.9,NO,Current,None,High,yes,III,16.7,0.5
+P10237,2019,48.0,Female,Canada,31.0,yes,never,None,Moderate,No,II,53.3,1.6
+P10189,2005,40.0, FEMALE,Germany,20.9,nan,Former,Moderate,Moderate,Yes,II,17.8,0.5
+P10491,2014,57.0,Female,india,22.7,No,Current,None,High,Yes,III,88.3,21.6
+P10886,2007,46.0,female,Germany,25.4,Yes,Never,None,Moderate,Yes,IV,52.0,6.4
+P10915,2021,54.0,Female,Australia,29.3,Yes,never,None,Moderate,Yes,III,52.1,16.4
+P10769,2016,61.0, FEMALE,UK,17.9,No,Current,Moderate,Moderate,No,II,95.2,22.5
+P10297,2019,43.0,female,india,16.0,Yes,current,Moderate,Low,No,II,29.9,9.5
+P10705,2002,58.0, FEMALE,Australia,27.3,Yes,Never,Moderate,Low,Yes,I,75.6,5.4
+P10408,2012,50.0,female,UK,25.5,NO,Former,None,Moderate,yes,III,68.6,11.6
+P10348,2014,63.0,Female,Germany,29.1,Yes,never,Low,Moderate,No,II,82.7,16.7
+P10038,2019,43.0,Female,UK,28.3,No,Current,None,Low,nan,III,51.2,3.1
+P10606,2006,38.0,F,U.K.,31.4,yes,Never,None,Moderate,No,II,12.9,3.5
+P10515,2004,55.0,Female,india,29.3,yes,Never,Moderate,High,Yes,II,59.2,9.5
+P10497,2015,64.0,Female,Canada,29.7,No,Current,None,low,NO,II,62.5,2.6
+P10107,2023,53.0,Female,USA ,29.1,No,Current,None,High,Yes,I,68.0,6.0
+P10285,2008,54.0,Female,USA,26.5,Yes,current,Moderate,Moderate,yes,I,66.5,9.3
+P10081,2014,57.0,Female,Bangladesh,,No,Former,Moderate,Low,No,III,80.8,6.2
+P10125,2015,44.0,Female,Canada,29.2,No,Never,Low,Moderate,No,I,80.8,11.4
+P10470,2021,49.0,Female,USA,22.7,Yes,Never,Low,High,Yes,IV,28.0,10.0
+P10420,2001,49.0,Female,USA ,27.8,No,Never,None,low,Yes,I,64.9,7.3
+P10979,2014,45.0,Female,Germany,26.5,No,Never,Moderate,Low,nan,III,56.7,12.1
+P10183,2024,40.0,Female,USA,32.6,No,Never,None,Low,Yes,IV,47.8,16.8
+P10908,2016,59.0,Female,U.K.,26.6,No,Former,Low,High,Yes,III,39.9,5.2
+P10246,2005,,Female,Australia,28.2,No,Never,None,Low,Yes,II,25.7,5.7
+P10205,2019,69.0,Female,Canada,29.8,No,Former,Moderate,Low,NO,II,96.9,15.0
+P10267,2017,66.0,F,India,16.0,No,Current,None,Moderate,nan,II,54.6,10.7
+P10779,2002,58.0,Female,UK,30.5,No,Never,None,Moderate,Yes,III,56.7,3.1
+P10545,2001,56.0,Female,UK,19.9,No,Never,High,Moderate,Yes,I,71.2,14.6
+P10049,2024,60.0,female,Canada,21.9,No,Never,Low,Moderate,NO,II,56.0,8.9
+P10892,2017,,Female,Canada,26.7,Yes,Never,None,High,No,II,54.0,7.8
+P10932,2022,,F,USA ,,Yes,Never,Low,Moderate,nan,stage ii,53.0,10.5
+P10577,2017,58.0,Female,USA,30.6,No,Never,Moderate,Moderate,Yes,III,90.3,7.8
+P10896,2004,56.0,Female,Bangladesh,26.0,No,Never,none,Moderate,No,II,54.5,11.3
+P10067,2003,63.0,Female,USA,29.3,NO,Former,Moderate,High,No,nan,73.8,4.4
+P10930,2021,38.0,Female,Bangladesh,25.6,No,Never,nan,Moderate,No,Stage 1,62.3,4.2
+P10337,2021,64.0,Female,U.K.,30.2,Yes,Current,None,Moderate,Yes,I,72.7,9.1
+P10345,2001,53.0,Female,india,21.0,Yes,Current,None,Low,Yes,nan,60.0,15.7
+P10733,2003,53.0,Female,U.K.,19.9,Yes,never,nan,Low,No,II,53.1,1.3
+P10330,2016,62.0,Female,Germany,26.8,No,Former,Low,High,No,I,51.5,8.4
+P10342,2018,59.0,female,Canada,35.7,yes,Never,Moderate,low,Yes,Stage 1,67.3,14.4
+P10706,2018,68.0,Female,UK,27.0,NO,Former,Low,High,NO,II,52.7,4.8
+P10799,2020,53.0,Female,Australia,31.2,No,Current,Moderate,Low,yes,III,78.1,2.8
+P10544,2013,37.0,Female,india,34.3,No,Former,None,High,Yes,II,33.4,11.9
+P10993,2005,69.0,F,U.K.,29.2,No,Never,None,High,Yes,II,53.9,7.5
+P10161,2010,55.0,Female,U.K.,28.0,No,Never,High,Low,Yes,I,50.8,2.1
+P10539,2009,51.0,F,india,31.2,No,Former,High,Moderate,NO,II,67.1,2.1
+P10001,2019,44.0,female,UK,22.1,No,Never,None,Moderate,No,III,33.2,0.5
+P10307,2024,42.0,Female,Germany,34.2,No,Never,Moderate,Moderate,No,I,38.3,5.7
+P10513,2000,59.0,Female,india,27.5,NO,Never,Low,Low,Yes,I,77.1,16.4
+P10227,2005,55.0,Female,USA,23.3,No,Never,Moderate,Low,Yes,I,79.4,21.1
+P10656,2015,52.0,F,india,37.4,Yes,never,Low,Moderate,No,I,75.4,16.9
+P10881,2010,69.0,Female,Australia,31.6,Yes,Never,Moderate,High,Yes,IV,65.9,6.1
+P10507,2004,67.0,Female,USA,,No,Former,Moderate,Low,Yes,stage ii,62.4,9.7
+P10825,2016,64.0,Female,Bangladesh,30.5,No,never,Low,low,No,II,72.8,6.8
+P10864,2023,,Female,India,21.0,yes,Former,Low,Low,Yes,III,32.4,7.6
+P10976,2014,74.0,Female,Germany,20.8,No,Never,Moderate,nan,NO,III,79.5,20.3
+P10674,2006,54.0,Female,India,26.6,No,Never,None,High,No,III,58.0,11.1
+P10644,2013,37.0,Female,Canada,28.2,Yes,Current,Moderate,Low,NO,III,22.1,1.2
+P10352,2018,61.0,Female,U.K.,17.3,No,Never,Low,High,No,I,54.1,2.2
+P10766,2000,43.0, FEMALE,Bangladesh,24.2,No,Never,Low,High,Yes,nan,50.5,8.5
+P10757,2009,68.0,F,USA,22.8,No,Never,Low,Moderate,No,I,107.3,0.5
+P10295,2000,53.0,Female,Australia,27.8,nan,Former,Low,High,Yes,II,69.9,4.5
+P10530,2000,59.0,F,Australia,22.2,No,Never,None,High,No,II,49.6,5.9
+P10683,2000,57.0,female,Germany,20.5,No,Never,Moderate,Low,Yes,II,59.7,3.0
+P10005,2020,45.0,Female,U.K.,19.7,No,Never,High,Moderate,No,I,76.8,14.9
+P10303,2007,29.0,F,Germany,17.2,No,Current,None,Low,Yes,III,39.4,5.1
+P10206,2011,80.0,Female,UK,21.7,yes,never,nan,Moderate,Yes,nan,72.2,15.4
+P10220,2004,39.0,Female,Canada,27.5,Yes,Current,None,Low,No,III,67.3,4.3
+P10153,2016,,F,Australia,25.2,NO,Never,High,Moderate,No,II,47.8,1.8
+P10064,2003,31.0,female,Germany,30.9,No,Current,None,Moderate,Yes,II,5.0,2.3
+P10619,2003,59.0,Female,Germany,22.5,No,Never,None,High,No,III,53.0,9.5
+P10638,2008,23.0,Female,Bangladesh,20.6,No,Former,None,Moderate,NO,II,55.8,12.3
+P10281,2004,59.0,F,Australia,20.3,No,Current,nan,High,Yes,II,68.3,6.5
+P10792,2004,49.0,female,Germany,24.4,Yes,Never,Low,High,No,III,28.8,4.2
+P10615,2011,57.0,F,Bangladesh,21.8,No,Current,Low,Moderate,Yes,II,55.7,3.5
+P10434,2004,59.0,Female,USA,29.7,No,Former,None,Low,yes,I,58.0,3.8
+P10570,2008,48.0,F,UK,25.1,No,Current,Low,Moderate,No,I,15.6,1.4
+P10008,2022,57.0,F,Australia,35.8,No,Current,None,Moderate,yes,IV,87.0,15.3
+P10033,2014,47.0,F,India,24.6,NO,Former,Low,HIGH,Yes,stage ii,58.3,16.8
+P10583,2011,66.0,F,Bangladesh,25.8,No,Former,None,Moderate,No,II,71.6,13.6
+P10121,2007,59.0,Female,U.K.,27.5,nan,Never,Moderate,Low,No,II,49.3,6.7
+P10322,2013,45.0,Female,Canada,32.6,No,Never,Moderate,Low,Yes,II,37.5,10.1
+P10510,2019,40.0,F,USA ,23.3,Yes,never,Moderate,Low,Yes,I,29.4,3.7
+P10181,2000,49.0,Female,Canada,32.7,NO,Never,Low,Low,nan,II,75.3,5.8
+P10930,2021,38.0,Female,Bangladesh,25.6,No,Never,nan,Moderate,No,Stage 1,62.3,4.2
+P10409,2019,26.0,Female,USA,38.2,yes,Never,Moderate,Low,No,I,40.0,15.9
+P10063,2016,41.0,Female,USA ,,NO,Former,High,Moderate,Yes,IV,19.7,12.8
+P10112,2002,55.0,Female,U.K.,26.9,No,Never,Low,nan,Yes,II,74.1,6.7
+P10160,2014,37.0,F,Australia,27.9,No,Former,None,Moderate,Yes,II,46.4,9.3
+P10992,2012,52.0,F,UK,21.6,NO,Never,None,Low,No,II,56.8,4.9
+P10730,2023,44.0,female,USA,24.7,yes,Never,Moderate,Low,No,II,19.7,1.5
+P10762,2022,59.0,Female,U.K.,21.2,No,Never,Moderate,Moderate,No,I,85.3,18.8
+P10416,2018,60.0,Female,India,26.3,No,Never,High,low,Yes,II,99.7,3.6
+P10921,2003,64.0,Female,Australia,31.5,yes,Never,Low,Moderate,No,Stage 1,50.5,0.5
+P10742,2000,53.0,F,Germany,24.1,Yes,Former,Low,Low,NO,Stage 1,56.8,1.4
+P10798,2016,20.0,Female,Germany,31.8,No,Never,Moderate,Moderate,Yes,II,48.6,12.1
+P10286,2002,57.0,Female,Canada,31.9,Yes,Never,Moderate,Moderate,No,III,39.7,3.0
+P10844,2018,53.0,Female,USA,24.3,NO,Current,Low,HIGH,No,stage ii,64.0,4.5
+P10388,2009,71.0,Female,USA ,18.8,No,Current,Moderate,Moderate,nan,III,32.2,8.3
+P10483,2011,38.0,F,India,25.4,No,Never,Moderate,Moderate,No,III,40.5,0.5
+P10630,2004,32.0,F,Bangladesh,28.2,yes,Never,Low,High,Yes,III,50.3,3.4
+P10235,2023,29.0,F,Germany,22.2,No,Never,Low,High,Yes,Stage 1,39.6,0.5
+P10325,2019,44.0,F,India,17.8,No,Never,None,Low,Yes,I,38.9,0.5
+P10133,2021,49.0,Female,U.K.,24.4,No,current,Low,Moderate,nan,I,18.7,3.2
+P10384,2014,52.0,F,india,26.0,Yes,Current,nan,Low,Yes,Stage 1,62.1,4.8
+P10877,2024,53.0,female,USA ,22.4,No,never,None,Low,No,III,68.3,8.7
+P10464,2011,65.0,Female,India,28.6,No,Former,None,Low,Yes,III,69.4,14.9
+P10137,2004,35.0,F,USA ,23.9,No,Current,none,High,NO,II,22.3,0.5
+P10028,2011,37.0,female,India,25.5,NO,never,None,High,NO,nan,17.5,1.3
+P10858,2009,56.0,female,UK,19.9,No,Former,Moderate,Moderate,Yes,III,30.7,7.7
+P10468,2014,52.0,female,U.K.,29.4,NO,nan,High,High,yes,II,59.1,8.2
+P10902,2000,71.0,female,Bangladesh,28.1,NO,Never,High,Low,yes,Stage 1,58.7,2.8
+P10271,2006,51.0,Female,USA,29.6,No,never,Low,Low,yes,II,51.0,10.2
+P10850,2023,36.0,Female,U.K.,20.6,nan,never,None,Moderate,Yes,III,51.7,13.4
+P10240,2021,60.0,Female,USA,30.2,Yes,Current,None,High,Yes,III,74.5,9.5
+P10780,2000,46.0,Female,Germany,31.4,No,Current,Moderate,Low,yes,III,60.9,8.6
+P10929,2023,62.0,Female,Bangladesh,35.1,NO,Never,None,Low,Yes,I,90.0,2.6
+P10475,2020,75.0,F,Germany,18.3,No,Never,none,High,No,II,78.2,9.6
+P10248,2002,54.0, FEMALE,USA,27.8,nan,Current,None,Low,NO,III,84.3,12.6
+P10170,2024,58.0,female,U.K.,24.0,NO,Current,Low,High,No,II,73.6,8.7
+P10291,2019,,F,Australia,25.6,No,Former,None,Moderate,No,I,23.2,3.8
+P10080,2015,46.0,Female,india,25.0,No,Current,None,High,No,IV,47.4,0.5
+P10773,2021,37.0,Female,USA ,28.4,No,never,None,Low,Yes,IV,39.8,0.5
+P10309,2024,38.0,Female,USA ,23.8,No,Current,Moderate,Moderate,yes,nan,21.3,3.1
+P10560,2012,41.0,Female,U.K.,19.3,NO,current,High,Moderate,Yes,II,35.8,14.9
+P10482,2002,55.0,female,USA,24.2,No,Never,None,nan,No,II,53.0,2.2
+P10748,2013,73.0,Female,UK,27.0,No,never,none,Moderate,Yes,III,59.5,6.3
+P10952,2014,49.0,Female,USA,30.5,yes,Never,Moderate,High,No,I,62.6,14.9
+P10050,2013,48.0, FEMALE,U.K.,25.0,Yes,Never,Moderate,nan,yes,Stage 1,93.2,11.6
+P10454,2009,31.0,Female,Australia,24.5,Yes,Current,None,Moderate,No,nan,24.0,7.6
+P10274,2024,58.0,Female,Bangladesh,26.0,Yes,Never,Low,High,yes,Stage 1,41.9,6.9
+P10741,2008,74.0,Female,USA ,24.7,Yes,never,Low,Moderate,No,II,94.8,3.8
+P10486,2004,46.0,Female,USA,25.6,NO,Never,Low,Low,Yes,IV,65.6,16.3
+P10645,2012,32.0,F,Australia,29.6,yes,Never,None,Low,No,nan,53.6,3.1
+P10681,2008,54.0,F,U.K.,32.4,NO,Never,Low,High,Yes,III,95.8,16.7
+P10184,2019,55.0,Female,Australia,26.7,Yes,current,nan,Low,No,II,40.6,10.0
+P10716,2020,33.0,female,UK,18.9,yes,Former,Moderate,Low,Yes,I,45.6,6.4
+P10887,2003,46.0,Female,india,27.9,Yes,Former,Moderate,High,Yes,nan,17.8,6.9
+P10660,2019,65.0,female,Bangladesh,25.5,No,Never,Low,Moderate,No,II,51.9,7.3
+P10315,2002,41.0,F,India,16.0,Yes,Never,None,Low,Yes,III,29.3,3.6
+P10596,2021,52.0,female,USA ,29.2,No,never,Low,Low,yes,II,75.6,6.4
+P10868,2020,56.0,female,USA,17.8,No,Former,Low,HIGH,yes,I,60.7,12.7
+P10238,2001,53.0,Female,UK,31.0,No,never,Low,nan,Yes,II,93.2,9.6
+P10304,2019,41.0,Female,Germany,30.7,yes,Former,Low,Low,Yes,III,44.3,1.0
+P10122,2011,44.0,female,India,28.3,Yes,Former,High,Moderate,yes,II,42.5,3.3
+P10758,2023,42.0,female,India,32.6,Yes,never,None,Low,Yes,II,47.6,7.3
+P10765,2021,40.0,Female,india,29.4,No,Current,Moderate,High,NO,II,37.2,13.8
+P10233,2016,41.0,Female,india,30.4,nan,Former,None,High,Yes,IV,54.2,7.4
+P10253,2018,,Female,Germany,23.1,No,Current,Moderate,Moderate,Yes,nan,64.9,14.6
+P10829,2014,49.0,Female,UK,36.2,NO,never,Moderate,Moderate,Yes,II,68.1,15.3
+P10428,2019,43.0,female,Australia,26.4,No,Former,Low,Moderate,No,I,67.3,5.1
+P10447,2002,51.0,Female,Bangladesh,31.5,Yes,Current,None,Low,Yes,II,91.0,11.1
+P10622,2015,69.0,Female,USA ,23.0,No,Former,None,Low,No,II,30.3,5.6
+P10840,2017,47.0,F,Canada,23.0,NO,current,Low,High,Yes,IV,29.8,6.3
+P10202,2019,65.0,Female,India,20.4,No,nan,None,Moderate,Yes,IV,29.8,0.5
+P10753,2004,34.0,Female,india,,nan,Never,High,Moderate,Yes,Stage 1,26.7,2.9
+P10511,2009,62.0,Female,USA ,27.4,No,Former,Moderate,Low,No,I,43.6,7.0
+P10610,2014,65.0,F,Canada,31.4,No,Never,Low,High,No,Stage 1,121.6,30.2
+P10700,2021,,Female,Australia,22.7,No,Never,None,Low,No,I,66.0,13.0
+P10419,2001,,female,UK,27.7,No,Current,Moderate,High,Yes,III,113.4,21.0
+P10120,2008,85.0, FEMALE,Australia,17.3,NO,nan,Moderate,Low,No,Stage 1,59.6,14.7
+P10368,2002,59.0, FEMALE,Germany,32.1,No,Current,Moderate,High,Yes,II,39.4,2.2
+P10048,2003,44.0,female,UK,22.3,Yes,Never,Moderate,nan,No,II,26.4,1.6
+P10772,2024,80.0,F,india,35.5,No,Never,Moderate,Low,No,IV,75.5,17.0
+P10824,2024,32.0,Female,India,28.4,yes,Never,nan,Low,Yes,III,34.8,4.3
+P10207,2006,61.0,female,Australia,27.3,Yes,Former,Moderate,Low,Yes,Stage 1,63.6,17.2
+P10969,2009,41.0,Female,USA,18.2,No,Former,none,Moderate,yes,I,62.0,6.7
